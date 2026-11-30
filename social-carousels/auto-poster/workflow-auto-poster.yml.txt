@@ -1,0 +1,77 @@
+name: Kreafy Auto Poster
+
+# Route 2: GitHub Actions cron + official APIs.
+# Har 30 minute mein khud chalta hai — script sirf DUE posts post karta hai
+# (10:00 PKT = 05:00 UTC, 19:00 PKT = 14:00 UTC; due-check logic poster.py mein hai).
+# Koi insani permission NAHI chahiye — koi environment approval nahi rakha gaya.
+# Jab tak repo variable AUTO_POSTER_MODE=live set nahi hota, script DRY-RUN
+# mode mein chalta hai (kuch post nahi hota) — setup mukammal honay par hi live hoga.
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write # receipts/status/folder-move wapas commit karne ke liye
+  issues: write # alerts par issue kholne ke liye
+
+concurrency:
+  group: kreafy-auto-poster
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependency
+        run: pip install -r social-carousels/auto-poster/requirements.txt
+
+      - name: Run auto-poster
+        env:
+          AUTO_POSTER_MODE: ${{ vars.AUTO_POSTER_MODE }}
+          # --- Secrets (repo Settings > Secrets and variables > Actions) ---
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+          # --- Variables (wahi page, Variables tab) ---
+          LINKEDIN_TOKEN_ISSUED_ON: ${{ vars.LINKEDIN_TOKEN_ISSUED_ON }}
+          LINKEDIN_API_VERSION: ${{ vars.LINKEDIN_API_VERSION }}
+          META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
+        run: python social-carousels/auto-poster/poster.py
+
+      - name: Alerts par GitHub issue kholo (agar koi alert ho)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ALERTS=social-carousels/auto-poster/alerts.json
+          if [ -f "$ALERTS" ] && [ "$(python3 -c "import json;print(len(json.load(open('$ALERTS'))))" 2>/dev/null || echo 0)" != "0" ]; then
+            python3 -c "import json; [print('-', a['message']) for a in json.load(open('$ALERTS'))]" > /tmp/alerts.md
+            gh issue create --title "Auto-Poster alert — $(date -u +%F)" --body-file /tmp/alerts.md || true
+          fi
+
+      - name: Receipts, status aur folder moves wapas commit karo
+        if: always()
+        run: |
+          git config user.name "kreafy-auto-poster"
+          git config user.email "actions@github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Koi tabdeeli nahi — commit skip."
+          else
+            git commit -m "auto-poster: receipts/status update [skip ci]"
+            git push
+          fi
