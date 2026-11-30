@@ -1,201 +1,201 @@
-date,time_pkt,q_no,title,folder,status,platforms
-2026-12-01,10:00,17,Kya ek prompt mein poori app banwa doon?,carousel-q17-v4,READY,"Facebook, LinkedIn, Instagram, X"
-2026-12-01,19:00,8,MVP kya hota hai?,carousel-q08-mvp,READY,"Facebook, LinkedIn, Instagram, X"
-2026-12-02,10:00,1,"Website, Web App, SaaS aur Mobile App mein kya farq hai?",carousels/q01-website-vs-app,READY,"Facebook, LinkedIn, Instagram, X"
-2026-12-02,19:00,2,Kya zero coding ke saath real app bana sakta hoon?,carousels/q02-zero-coding-real-app,READY,"Facebook, LinkedIn, Instagram, X"
-2026-12-03,10:00,3,Sabse pehle konsa AI tool use karun?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-03,19:00,4,"Lovable, Replit, Bolt, AI tool Code, Cursor aur FlutterFlow kya",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-04,10:00,5,Kya ek hi AI tool se poora product ban sakta hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-04,19:00,6,"Kya HTML, CSS, JavaScript seekhna zaroori hai?",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-05,10:00,7,"Website, SaaS ya mobile app-pehle kya banaun?",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-05,19:00,9,Idea validate kya hota hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-06,10:00,10,Kaise pata chalega mera idea AI se ban sakta hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-06,19:00,11,"""Meri app bana do"" kyun enough nahi?",carousels/q11-meri-app-bana-do,READY,"Facebook, LinkedIn, Instagram, X"
-2026-12-07,10:00,12,Perfect prompt kya hota hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-07,19:00,13,PRD kya hai?,carousels/q13-prd-kya-hai,READY,"Facebook, LinkedIn, Instagram, X"
-2026-12-08,10:00,14,App Flow kya hota hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-08,19:00,15,User Journey kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-09,10:00,16,Tech Stack kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-09,19:00,18,Feature-by-feature build kyun?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-10,10:00,19,Plan Mode kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-10,19:00,20,AI ka plan acha hai ya nahi kaise pata chale?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-11,10:00,21,AI meri purani baat kyun bhoolti hai?,carousels/q21-ai-bhoolti-kyun,READY,"Facebook, LinkedIn, Instagram, X"
-2026-12-11,19:00,22,Context Window kya hai?,carousels/q22-context-window,READY,"Facebook, LinkedIn, Instagram, X"
-2026-12-12,10:00,23,Project bara ho kar AI weak kyun lagti hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-12,19:00,24,Nayi chat kab start karni chahiye?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-13,10:00,25,CLAUDE.md ya project instructions kya hain?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-13,19:00,26,Project ki memory kaise maintain karun?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-14,10:00,27,AI ko old feature change karne se kaise rokun?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-14,19:00,28,AI bug fix karte hue doosri files kyun change karti hai?,carousels/q28-ai-doosri-files,READY,"Facebook, LinkedIn, Instagram, X"
-2026-12-15,10:00,29,Nayi AI session project kaise samjhe?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-15,19:00,30,Kaunsi documents honi chahiye?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-16,10:00,31,UI aur UX kya hain?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-16,19:00,32,Designer banna zaroori hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-17,10:00,33,Competitor screenshot de sakta hoon?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-17,19:00,34,Reference aur copy mein difference?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-18,10:00,35,Mobile-first kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-18,19:00,36,Responsive design kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-19,10:00,37,Desktop par sahi aur mobile par toot kyun jati hai?,carousels/q37-desktop-mobile-toot,READY,"Facebook, LinkedIn, Instagram, X"
-2026-12-19,19:00,38,Colors aur fonts kaise select karun?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-20,10:00,39,AI UI cheap kyun lagti hai?,carousels/q39-ai-ui-cheap,READY,"Facebook, LinkedIn, Instagram, X"
-2026-12-20,19:00,40,UI easy hai ya nahi kaise check karun?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-21,10:00,41,Database kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-21,19:00,42,database tool/Firebase kya hain?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-22,10:00,43,"Table, Row, Column kya hain?",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-22,19:00,44,Schema kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-23,10:00,45,Authentication kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-23,19:00,46,Email/password login kaise kaam karta hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-24,10:00,47,Google Login button se hi sab kyun nahi hota?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-24,19:00,48,Forgot Password kya karta hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-25,10:00,49,Ali ko Ahmed ka data kaise na dikhe?,carousels/q49-ali-ahmed-data,READY,"Facebook, LinkedIn, Instagram, X"
-2026-12-25,19:00,50,RLS kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-26,10:00,51,Git kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-26,19:00,52,GitHub kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-27,10:00,53,Git aur GitHub same hain?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-27,19:00,54,Repository kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-28,10:00,55,Commit kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-28,19:00,101,AI se banaya project spaghetti code banne se kaise bachayein?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-29,10:00,102,Kab feature banana band karke refactor karna chahiye?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-29,19:00,103,AI har feature ke liye naya pattern bana rahi ho to?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-30,10:00,104,Reusable component kab banana hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-30,19:00,105,Duplicate logic kaise pakrein?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-31,10:00,106,Monolith ya Microservices?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2026-12-31,19:00,107,Large SaaS modules mein kaise divide ho?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-01,10:00,108,"Frontend, backend aur database boundary?",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-01,19:00,109,ADR kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-02,10:00,110,Code 5 saal maintain ho sakta hai ya nahi kaise check karein?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-02,19:00,111,"100,000 lines AI ko kaise samjhayen?",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-03,10:00,112,CLAUDE.md mein kya hona chahiye?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-03,19:00,113,CLAUDE.md kitni bari ho?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-04,10:00,114,"PRD, docs aur code disagree karein to?",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-04,19:00,115,"AI ko ""kyun"" kaise yaad rahe?",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-05,10:00,201,ChatGPT/Codex ka package khatam ho gaya. AI tool Code se,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-05,19:00,202,Kya puri ChatGPT chat AI tool ko deni chahiye?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-06,10:00,203,Perfect HANDOFF.md mein kya hona chahiye?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-06,19:00,204,"""Kya kiya"" ya ""kyun kiya"" - kya important hai?",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-07,10:00,205,AGENTS.md aur CLAUDE.md dono kaise rakhein?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-07,19:00,206,Universal PROJECT_RULES.md bana sakte hain?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-08,10:00,207,New AI ne project sach mein samjha ya guess kar rahi hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-08,19:00,208,"New AI ko ""Read everything"" bolna chahiye?",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-09,10:00,209,Read-only onboarding phase kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-09,19:00,210,ChatGPT aur AI tool opposite architecture advice dein to?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-10,10:00,211,Har session mein repo dobara read hone se kaise bachayein?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-10,19:00,212,"50,000 lines ko 500 words mein kaise explain karein?",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-11,10:00,213,Kya always loaded hona chahiye?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-11,19:00,214,CLAUDE.md/AGENTS.md bohat lambi ho sakti hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-12,10:00,215,AI ko pehle search phir read kaise karwayein?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-12,19:00,216,Allowed folders dene se fayda?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-13,10:00,217,Huge log file kaise handle karein?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-13,19:00,218,Cheap model search aur strong model reasoning?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-14,10:00,219,Token kahan waste ho rahe hain kaise pata chale?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-14,19:00,220,Har task ke end par short handoff?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-15,10:00,221,Chat memory vs project memory?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-15,19:00,222,Kya AI memory mein aur kya repo mein?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-16,10:00,251,"User bolta hai ""ye feature chahiye."" Kaise pata chale ke asal",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-16,19:00,252,Product banane se pehle kitne users se baat karein?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-17,10:00,253,Competitor already same product bana raha hai. Kya karein?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-17,19:00,254,User interview mein real pain kaise nikalein?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-18,10:00,255,Feature request aur business opportunity mein difference?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-18,19:00,256,MVP mein kya hona chahiye?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-19,10:00,257,Product fail ho raha hai ya marketing weak hai-kaise pata,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-19,19:00,258,Full app banaye bina demand test kaise karein?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-20,10:00,259,Pivot kab karein?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-20,19:00,260,"Kab keh sakte hain ""Ab build karna worth it hai""?",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-21,10:00,261,"Client bole ""simple feature hai"" lekin andar 20 hidden",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-21,19:00,262,"Requirement ko ""clear enough to build"" kaise banayein?",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-22,10:00,263,Acceptance Criteria kya hain?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-22,19:00,264,Requirement halfway change ho jaye to?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-23,10:00,265,Scope creep kya hai aur kaise rokein?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-23,19:00,266,"Must Have, Should Have, Nice to Have kaise decide karein?",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-24,10:00,267,Large feature ko chhote parts mein kaise todhein?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-24,19:00,268,Hidden failure states kaise identify karein?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-25,10:00,269,Requirement aur technical limitation clash karein to?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-25,19:00,270,Definition of Done kya honi chahiye?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-26,10:00,271,Har screen manually style karne ke bajaye complete Design,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-26,19:00,272,"Button, input, modal ke multiple versions kab justified hain?",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-27,10:00,273,Design Tokens kya hain?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-27,19:00,274,Breakpoints kaise choose karein?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-28,10:00,275,Component responsive hai ya sirf hamare phone par acha lag,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-28,19:00,276,Dark Mode production-grade kaise banayein?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-29,10:00,277,"Loading, Empty, Error aur Disabled states pehle kyun design",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-29,19:00,278,AI duplicate components bana rahi ho to kaise rokein?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-30,10:00,279,Existing app redesign ek hi release mein ya gradually?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-30,19:00,280,UI library upgrade se 100 screens break na hon-to architecture,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-31,10:00,301,Browser user ki request server tak exactly kaise bhejta hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-01-31,19:00,302,"HTTP GET, POST, PUT/PATCH aur DELETE ko wrong use karne",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-01,10:00,303,"Cookie, session aur token mein difference kya hai?",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-01,19:00,304,"SameSite, Secure aur HttpOnly cookie settings kya protect",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-02,10:00,305,Browser cache kab old/broken version dikhata hai aur safely,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-02,19:00,306,DNS change ke baad kuch users ko old server kyun dikhta hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-03,10:00,307,CDN kya karta hai aur har app ko kab useful hota hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-03,19:00,308,Browser localStorage mein kya rakhna safe hai aur kya bilkul,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-04,10:00,309,Client-side aur server-side rendering ke production trade-offs,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-04,19:00,310,"Browser, server aur database timeouts alag kyun configure",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-05,10:00,311,API endpoint feature ke hisaab se design karein ya database,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-05,19:00,312,API response format poore product mein consistent kaise,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-06,10:00,313,Error response user-friendly bhi ho aur attacker ko sensitive,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-06,19:00,314,Pagination kab offset-based ho aur kab cursor-based?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-07,10:00,315,API filtering/sorting open chhorne se performance/security,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-07,19:00,316,Mobile app purani API use kar rahi ho aur backend change,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-08,10:00,317,"/v1, /v2 API version kab introduce karein?",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-08,19:00,318,Frontend aur backend API contract mismatch automatically,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-09,10:00,319,"Public API ke liye keys, quotas aur abuse protection kaise",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-09,19:00,320,API documentation implementation ke saath sync kaise,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-10,10:00,321,Do users last available item same waqt buy karein to,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-10,19:00,322,Transaction kab zaroori hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-11,10:00,351,Kaunsa task normal API request mein nahi chalna chahiye aur,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-11,19:00,352,Video render 20 minutes leta hai-to UX/backend flow kaise,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-12,10:00,353,Background job fail ho to kitni baar retry karni chahiye?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-12,19:00,354,Retry ke darmiyan delay ya exponential backoff kyun use hota,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-13,10:00,355,Permanent failing job ko infinite retry se kaise bachayein?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-13,19:00,356,Dead Letter Queue kya problem solve karti hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-14,10:00,357,Same background job do baar chale to duplicate result kaise,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-14,19:00,358,User job cancel kare to running worker ko safely kaise stop,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-15,10:00,359,Worker crash ho jaye to half-done work kaise recover ho?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-15,19:00,360,Queue backlog barhta jaye to kab alert/autoscale karna,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-16,10:00,361,Payment provider same webhook 5 baar bheje to action ek hi,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-16,19:00,362,Idempotency key practically kaise design karein?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-17,10:00,363,Webhook sender genuine hai ya attacker-kaise verify karein?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-17,19:00,364,Webhook receive ho gaya lekin processing fail hui-to provider,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-18,10:00,365,Events wrong order mein aa jayen to final state galat hone se,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-18,19:00,366,Old event late aaye aur new state overwrite kar de-to event,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-19,10:00,401,Threat Modeling kya hai aur feature build hone se pehle,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-19,19:00,402,SQL Injection AI-generated code mein kaise aa sakti hai aur,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-20,10:00,403,XSS ka real attack path kya hai aur user content safely render,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-20,19:00,404,CSRF kya hai aur cookie-based auth systems mein kaise,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-21,10:00,405,"SSRF kya hai aur ""user URL do, server fetch kare"" feature",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-21,19:00,406,Directory Traversal kya hai aur uploads/downloads mein kaise,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-22,10:00,451,"Logs, metrics aur traces alag kyun hain?",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-22,19:00,452,"Customer bole ""2:14 PM payment fail hui""-exact request kaise",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-23,10:00,453,Correlation/Request ID multiple services mein kaise carry hoti,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-23,19:00,454,Har cheez log karna kyun bad idea hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-24,10:00,455,"Logs mein passwords, tokens aur personal data accidentally",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-24,19:00,456,Kaunse metrics har production SaaS ko minimum monitor,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-25,10:00,501,Customer Pay button double-click kare to double charge kaise,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-25,19:00,502,Payment provider success bole lekin webhook late aaye-to UI,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-26,10:00,503,Subscription database aur payment provider disagree karein to,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-26,19:00,504,Failed renewal ke baad grace period kitna aur features kab,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-27,10:00,505,Upgrade/downgrade mid-cycle charges/proration kaise handle,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-27,19:00,506,Refund hone par consumed credits/features ka kya hoga?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-28,10:00,507,Chargeback/dispute aaye to admin workflow aur evidence,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-02-28,19:00,508,Stolen cards/fraudulent accounts ka behavior kaise detect,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-03-01,10:00,509,Tax/VAT/sales-tax kab serious business issue ban jata hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-03-01,19:00,510,Payment ledger/audit history immutable kyun honi chahiye?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-03-02,10:00,511,Transactional aur marketing email separate kyun treat karni,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-03-02,19:00,512,"Email ""sent"" aur actually inbox deliver hone mein difference",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-03-03,10:00,513,"SPF, DKIM aur DMARC practical taur par kya solve karte hain?",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-03-03,19:00,514,Hard bounce aur soft bounce mein system behavior kya ho?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-03-04,10:00,515,User unsubscribe kare to kis emails ko phir bhi bhejna ho sakta,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-03-04,19:00,516,OTP SMS delay ho jaye to multiple OTP requests safely kaise,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-03-05,10:00,517,SMS abuse se attacker hamara bill kaise barha sakta hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-03-05,19:00,518,Push notification permission deny ho to fallback kya ho?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-03-06,10:00,519,User multiple devices use kare to notification preferences,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-03-06,19:00,520,Email/SMS provider outage ho to important messages kaise,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-03-07,10:00,521,Mobile app offline ho jaye to user changes lose na hon-kaise,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-03-07,19:00,522,Offline changes aur server changes clash karein to conflict,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-03-08,10:00,551,"Google page ko discover, crawl, index aur rank kaise karta hai?",,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-03-08,19:00,552,Website live hai lekin Google mein nahi aa rahi-to systematic,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-03-09,10:00,553,Duplicate pages search engines ko kaise confuse kar sakte,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-03-09,19:00,554,Canonical URL kya problem solve karti hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-03-10,10:00,555,JavaScript-heavy app ka SEO traditional website se kaise,,QUEUED,"Facebook, LinkedIn, Instagram, X"
-2027-03-10,19:00,556,Structured Data / Schema Markup kab useful hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X"
+date,time_pkt,q_no,title,folder,status,platforms,notes,lead_pack
+2026-12-01,10:00,17,Kya ek prompt mein poori app banwa doon?,queue/q17-ek-prompt-app,READY,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-01,19:00,8,MVP kya hota hai?,queue/q08-mvp,READY,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-02,10:00,1,"Website, Web App, SaaS aur Mobile App mein kya farq hai?",queue/q01-website-vs-app,READY,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-02,19:00,2,Kya zero coding ke saath real app bana sakta hoon?,queue/q02-zero-coding-real-app,READY,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-03,10:00,3,Sabse pehle konsa AI tool use karun?,queue/q03-pehla-ai-tool,READY,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-03,19:00,4,"Lovable, Replit, Bolt, AI tool Code, Cursor aur FlutterFlow kya",queue/q04-tools-kya-hain,READY,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-04,10:00,5,Kya ek hi AI tool se poora product ban sakta hai?,queue/q05-ek-tool-product,READY,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-04,19:00,6,"Kya HTML, CSS, JavaScript seekhna zaroori hai?",queue/q06-html-css-js,READY,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-05,10:00,7,"Website, SaaS ya mobile app-pehle kya banaun?",queue/q07-pehle-kya-banaun,READY,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-05,19:00,9,Idea validate kya hota hai?,queue/q09-idea-validate,READY,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-06,10:00,10,Kaise pata chalega mera idea AI se ban sakta hai?,queue/q10-idea-ban-sakta,READY,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-06,19:00,11,"""Meri app bana do"" kyun enough nahi?",queue/q11-meri-app-bana-do,READY,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-07,10:00,12,Perfect prompt kya hota hai?,queue/q12-perfect-prompt,READY,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2026-12-07,19:00,13,PRD kya hai?,queue/q13-prd-kya-hai,READY,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-08,10:00,14,App Flow kya hota hai?,queue/q14-app-flow,READY,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-08,19:00,15,User Journey kya hai?,queue/q15-user-journey,READY,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-09,10:00,16,Tech Stack kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-09,19:00,18,Feature-by-feature build kyun?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-10,10:00,19,Plan Mode kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2026-12-10,19:00,20,AI ka plan acha hai ya nahi kaise pata chale?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-11,10:00,21,AI meri purani baat kyun bhoolti hai?,queue/q21-ai-bhoolti-kyun,READY,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2026-12-11,19:00,22,Context Window kya hai?,queue/q22-context-window,READY,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2026-12-12,10:00,23,Project bara ho kar AI weak kyun lagti hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-12,19:00,24,Nayi chat kab start karni chahiye?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2026-12-13,10:00,25,CLAUDE.md ya project instructions kya hain?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2026-12-13,19:00,26,Project ki memory kaise maintain karun?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-14,10:00,27,AI ko old feature change karne se kaise rokun?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-14,19:00,28,AI bug fix karte hue doosri files kyun change karti hai?,queue/q28-ai-doosri-files,READY,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2026-12-15,10:00,29,Nayi AI session project kaise samjhe?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2026-12-15,19:00,30,Kaunsi documents honi chahiye?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-16,10:00,31,UI aur UX kya hain?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2026-12-16,19:00,32,Designer banna zaroori hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-17,10:00,33,Competitor screenshot de sakta hoon?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-17,19:00,34,Reference aur copy mein difference?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-18,10:00,35,Mobile-first kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2026-12-18,19:00,36,Responsive design kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2026-12-19,10:00,37,Desktop par sahi aur mobile par toot kyun jati hai?,queue/q37-desktop-mobile-toot,READY,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2026-12-19,19:00,38,Colors aur fonts kaise select karun?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-20,10:00,39,AI UI cheap kyun lagti hai?,queue/q39-ai-ui-cheap,READY,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2026-12-20,19:00,40,UI easy hai ya nahi kaise check karun?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2026-12-21,10:00,41,Database kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2026-12-21,19:00,42,database tool/Firebase kya hain?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-22,10:00,43,"Table, Row, Column kya hain?",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2026-12-22,19:00,44,Schema kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-23,10:00,45,Authentication kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2026-12-23,19:00,46,Email/password login kaise kaam karta hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-24,10:00,47,Google Login button se hi sab kyun nahi hota?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-24,19:00,48,Forgot Password kya karta hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-25,10:00,49,Ali ko Ahmed ka data kaise na dikhe?,queue/q49-ali-ahmed-data,READY,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2026-12-25,19:00,50,RLS kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2026-12-26,10:00,51,Git kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-26,19:00,52,GitHub kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-27,10:00,53,Git aur GitHub same hain?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-27,19:00,54,Repository kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-28,10:00,55,Commit kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack1-pehle-qadam.pdf
+2026-12-28,19:00,101,AI se banaya project spaghetti code banne se kaise bachayein?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2026-12-29,10:00,102,Kab feature banana band karke refactor karna chahiye?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2026-12-29,19:00,103,AI har feature ke liye naya pattern bana rahi ho to?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2026-12-30,10:00,104,Reusable component kab banana hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2026-12-30,19:00,105,Duplicate logic kaise pakrein?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2026-12-31,10:00,106,Monolith ya Microservices?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2026-12-31,19:00,107,Large SaaS modules mein kaise divide ho?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2027-01-01,10:00,108,"Frontend, backend aur database boundary?",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2027-01-01,19:00,109,ADR kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2027-01-02,10:00,110,Code 5 saal maintain ho sakta hai ya nahi kaise check karein?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2027-01-02,19:00,111,"100,000 lines AI ko kaise samjhayen?",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2027-01-03,10:00,112,CLAUDE.md mein kya hona chahiye?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2027-01-03,19:00,113,CLAUDE.md kitni bari ho?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2027-01-04,10:00,114,"PRD, docs aur code disagree karein to?",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2027-01-04,19:00,115,"AI ko ""kyun"" kaise yaad rahe?",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2027-01-05,10:00,201,ChatGPT/Codex ka package khatam ho gaya. AI tool Code se,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2027-01-05,19:00,202,Kya puri ChatGPT chat AI tool ko deni chahiye?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2027-01-06,10:00,203,Perfect HANDOFF.md mein kya hona chahiye?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2027-01-06,19:00,204,"""Kya kiya"" ya ""kyun kiya"" - kya important hai?",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2027-01-07,10:00,205,AGENTS.md aur CLAUDE.md dono kaise rakhein?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2027-01-07,19:00,206,Universal PROJECT_RULES.md bana sakte hain?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2027-01-08,10:00,207,New AI ne project sach mein samjha ya guess kar rahi hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2027-01-08,19:00,208,"New AI ko ""Read everything"" bolna chahiye?",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2027-01-09,10:00,209,Read-only onboarding phase kya hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2027-01-09,19:00,210,ChatGPT aur AI tool opposite architecture advice dein to?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2027-01-10,10:00,211,Har session mein repo dobara read hone se kaise bachayein?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2027-01-10,19:00,212,"50,000 lines ko 500 words mein kaise explain karein?",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2027-01-11,10:00,213,Kya always loaded hona chahiye?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2027-01-11,19:00,214,CLAUDE.md/AGENTS.md bohat lambi ho sakti hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2027-01-12,10:00,215,AI ko pehle search phir read kaise karwayein?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2027-01-12,19:00,216,Allowed folders dene se fayda?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2027-01-13,10:00,217,Huge log file kaise handle karein?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2027-01-13,19:00,218,Cheap model search aur strong model reasoning?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2027-01-14,10:00,219,Token kahan waste ho rahe hain kaise pata chale?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2027-01-14,19:00,220,Har task ke end par short handoff?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2027-01-15,10:00,221,Chat memory vs project memory?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2027-01-15,19:00,222,Kya AI memory mein aur kya repo mein?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack2-ai-ke-saath-kaam.pdf
+2027-01-16,10:00,251,"User bolta hai ""ye feature chahiye."" Kaise pata chale ke asal",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-16,19:00,252,Product banane se pehle kitne users se baat karein?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-01-17,10:00,253,Competitor already same product bana raha hai. Kya karein?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-17,19:00,254,User interview mein real pain kaise nikalein?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-18,10:00,255,Feature request aur business opportunity mein difference?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-18,19:00,256,MVP mein kya hona chahiye?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-19,10:00,257,Product fail ho raha hai ya marketing weak hai-kaise pata,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-19,19:00,258,Full app banaye bina demand test kaise karein?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-01-20,10:00,259,Pivot kab karein?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-20,19:00,260,"Kab keh sakte hain ""Ab build karna worth it hai""?",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-21,10:00,261,"Client bole ""simple feature hai"" lekin andar 20 hidden",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-21,19:00,262,"Requirement ko ""clear enough to build"" kaise banayein?",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-22,10:00,263,Acceptance Criteria kya hain?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-22,19:00,264,Requirement halfway change ho jaye to?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-23,10:00,265,Scope creep kya hai aur kaise rokein?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-01-23,19:00,266,"Must Have, Should Have, Nice to Have kaise decide karein?",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-24,10:00,267,Large feature ko chhote parts mein kaise todhein?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-24,19:00,268,Hidden failure states kaise identify karein?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-25,10:00,269,Requirement aur technical limitation clash karein to?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-25,19:00,270,Definition of Done kya honi chahiye?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2027-01-26,10:00,271,Har screen manually style karne ke bajaye complete Design,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-26,19:00,272,"Button, input, modal ke multiple versions kab justified hain?",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-27,10:00,273,Design Tokens kya hain?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-27,19:00,274,Breakpoints kaise choose karein?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-28,10:00,275,Component responsive hai ya sirf hamare phone par acha lag,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-28,19:00,276,Dark Mode production-grade kaise banayein?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-29,10:00,277,"Loading, Empty, Error aur Disabled states pehle kyun design",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-29,19:00,278,AI duplicate components bana rahi ho to kaise rokein?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-30,10:00,279,Existing app redesign ek hi release mein ya gradually?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-30,19:00,280,UI library upgrade se 100 screens break na hon-to architecture,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack3-design.pdf
+2027-01-31,10:00,301,Browser user ki request server tak exactly kaise bhejta hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-01-31,19:00,302,"HTTP GET, POST, PUT/PATCH aur DELETE ko wrong use karne",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-01,10:00,303,"Cookie, session aur token mein difference kya hai?",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-01,19:00,304,"SameSite, Secure aur HttpOnly cookie settings kya protect",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-02,10:00,305,Browser cache kab old/broken version dikhata hai aur safely,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-02,19:00,306,DNS change ke baad kuch users ko old server kyun dikhta hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-03,10:00,307,CDN kya karta hai aur har app ko kab useful hota hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-03,19:00,308,Browser localStorage mein kya rakhna safe hai aur kya bilkul,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-04,10:00,309,Client-side aur server-side rendering ke production trade-offs,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-04,19:00,310,"Browser, server aur database timeouts alag kyun configure",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-05,10:00,311,API endpoint feature ke hisaab se design karein ya database,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-05,19:00,312,API response format poore product mein consistent kaise,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-06,10:00,313,Error response user-friendly bhi ho aur attacker ko sensitive,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-06,19:00,314,Pagination kab offset-based ho aur kab cursor-based?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-07,10:00,315,API filtering/sorting open chhorne se performance/security,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-07,19:00,316,Mobile app purani API use kar rahi ho aur backend change,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-08,10:00,317,"/v1, /v2 API version kab introduce karein?",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-08,19:00,318,Frontend aur backend API contract mismatch automatically,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-09,10:00,319,"Public API ke liye keys, quotas aur abuse protection kaise",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-09,19:00,320,API documentation implementation ke saath sync kaise,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-10,10:00,321,Do users last available item same waqt buy karein to,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-10,19:00,322,Transaction kab zaroori hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-11,10:00,351,Kaunsa task normal API request mein nahi chalna chahiye aur,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-11,19:00,352,Video render 20 minutes leta hai-to UX/backend flow kaise,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-12,10:00,353,Background job fail ho to kitni baar retry karni chahiye?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-12,19:00,354,Retry ke darmiyan delay ya exponential backoff kyun use hota,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-13,10:00,355,Permanent failing job ko infinite retry se kaise bachayein?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-13,19:00,356,Dead Letter Queue kya problem solve karti hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-14,10:00,357,Same background job do baar chale to duplicate result kaise,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-14,19:00,358,User job cancel kare to running worker ko safely kaise stop,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-15,10:00,359,Worker crash ho jaye to half-done work kaise recover ho?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-15,19:00,360,Queue backlog barhta jaye to kab alert/autoscale karna,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-16,10:00,361,Payment provider same webhook 5 baar bheje to action ek hi,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-16,19:00,362,Idempotency key practically kaise design karein?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-17,10:00,363,Webhook sender genuine hai ya attacker-kaise verify karein?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-17,19:00,364,Webhook receive ho gaya lekin processing fail hui-to provider,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-18,10:00,365,Events wrong order mein aa jayen to final state galat hone se,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-18,19:00,366,Old event late aaye aur new state overwrite kar de-to event,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack4-data-security.pdf
+2027-02-19,10:00,401,Threat Modeling kya hai aur feature build hone se pehle,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2027-02-19,19:00,402,SQL Injection AI-generated code mein kaise aa sakti hai aur,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2027-02-20,10:00,403,XSS ka real attack path kya hai aur user content safely render,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2027-02-20,19:00,404,CSRF kya hai aur cookie-based auth systems mein kaise,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2027-02-21,10:00,405,"SSRF kya hai aur ""user URL do, server fetch kare"" feature",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2027-02-21,19:00,406,Directory Traversal kya hai aur uploads/downloads mein kaise,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2027-02-22,10:00,451,"Logs, metrics aur traces alag kyun hain?",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2027-02-22,19:00,452,"Customer bole ""2:14 PM payment fail hui""-exact request kaise",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2027-02-23,10:00,453,Correlation/Request ID multiple services mein kaise carry hoti,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2027-02-23,19:00,454,Har cheez log karna kyun bad idea hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2027-02-24,10:00,455,"Logs mein passwords, tokens aur personal data accidentally",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2027-02-24,19:00,456,Kaunse metrics har production SaaS ko minimum monitor,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack5-launch.pdf
+2027-02-25,10:00,501,Customer Pay button double-click kare to double charge kaise,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-02-25,19:00,502,Payment provider success bole lekin webhook late aaye-to UI,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-02-26,10:00,503,Subscription database aur payment provider disagree karein to,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-02-26,19:00,504,Failed renewal ke baad grace period kitna aur features kab,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-02-27,10:00,505,Upgrade/downgrade mid-cycle charges/proration kaise handle,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-02-27,19:00,506,Refund hone par consumed credits/features ka kya hoga?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-02-28,10:00,507,Chargeback/dispute aaye to admin workflow aur evidence,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-02-28,19:00,508,Stolen cards/fraudulent accounts ka behavior kaise detect,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-03-01,10:00,509,Tax/VAT/sales-tax kab serious business issue ban jata hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-03-01,19:00,510,Payment ledger/audit history immutable kyun honi chahiye?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-03-02,10:00,511,Transactional aur marketing email separate kyun treat karni,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-03-02,19:00,512,"Email ""sent"" aur actually inbox deliver hone mein difference",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-03-03,10:00,513,"SPF, DKIM aur DMARC practical taur par kya solve karte hain?",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-03-03,19:00,514,Hard bounce aur soft bounce mein system behavior kya ho?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-03-04,10:00,515,User unsubscribe kare to kis emails ko phir bhi bhejna ho sakta,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-03-04,19:00,516,OTP SMS delay ho jaye to multiple OTP requests safely kaise,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-03-05,10:00,517,SMS abuse se attacker hamara bill kaise barha sakta hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-03-05,19:00,518,Push notification permission deny ho to fallback kya ho?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-03-06,10:00,519,User multiple devices use kare to notification preferences,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-03-06,19:00,520,Email/SMS provider outage ho to important messages kaise,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-03-07,10:00,521,Mobile app offline ho jaye to user changes lose na hon-kaise,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-03-07,19:00,522,Offline changes aur server changes clash karein to conflict,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-03-08,10:00,551,"Google page ko discover, crawl, index aur rank kaise karta hai?",,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-03-08,19:00,552,Website live hai lekin Google mein nahi aa rahi-to systematic,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-03-09,10:00,553,Duplicate pages search engines ko kaise confuse kar sakte,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-03-09,19:00,554,Canonical URL kya problem solve karti hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-03-10,10:00,555,JavaScript-heavy app ka SEO traditional website se kaise,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf
+2027-03-10,19:00,556,Structured Data / Schema Markup kab useful hai?,,QUEUED,"Facebook, LinkedIn, Instagram, X","Miss ho jaye to next day usi time — do posts ikathi ja sakti hain, koi issue nahi",Kreafy-pack6-growth.pdf

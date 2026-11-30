@@ -1,0 +1,1104 @@
+[
+ {
+  "a_short": "Jo suna, wohi khol liya. Confusion barhti gayi, app nahi bani.",
+  "a_title": "Sab tools ek saath",
+  "b_short": "Website, mobile ya planning — har kaam ka apna tool hai.",
+  "b_title": "Kaam ke hisab se tool",
+  "cap_body": "Tool is baat par depend karta hai ke tum bana kya rahe ho. Website ya SaaS ke liye visual AI builder, mobile app ke liye mobile builder, aur planning ke liye ChatGPT jaisa AI tool.\n\nBeginner ki galti: har tool try karte rehna. Ek simple recommended path pakro — pehle kaam tay karo, tool khud saaf ho jayega.",
+  "cap_hook": "Sab se pehle kaunsa AI tool use karun? Jawab tool mein nahi, tumhare kaam mein hai.",
+  "cap_q": "Tum is waqt kaunsa tool use kar rahe ho?",
+  "cap_x": "Pehla AI tool kaunsa loon?\n\nJawab: pehle tay karo bana kya rahe ho. Website/SaaS = visual builder, mobile = mobile builder, planning = ChatGPT.\n\nKaam pehle, tool baad mein.",
+  "cover_head": [
+   [
+    [
+     "SAB SE PEHLA",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "tool",
+     "script",
+     "B"
+    ],
+    [
+     " KAUNSA?",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "faded": "TOOL?",
+  "hook": [
+   [
+    [
+     "Har tool khol liya, lekin ",
+     0
+    ],
+    [
+     "shuruaat",
+     1
+    ]
+   ],
+   [
+    [
+     "phir bhi nahi hui. Wajah andar hai.",
+     0
+    ]
+   ]
+  ],
+  "p2_body": "Beginner sab se pehle tool ki list bana leta hai — ye bhi khol liya, wo bhi try kar liya. Nateeja: har tool aadha samajh aya, aur asal app ek bhi nahi bani. Masla tool ki kami nahi, pehle qadam ki confusion hai.",
+  "p2_faded": "LIST",
+  "p2_head": [
+   [
+    [
+     "HAR",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "tool?",
+     "script",
+     "B"
+    ]
+   ]
+  ],
+  "p2_kicker": "SAB SE AAM ULJHAN",
+  "p2_misaal": "Bazaar jao aur har dukaan se kuch khareed lo — ghar aa kar pata chale khana phir bhi nahi bana.",
+  "p2_punch": "Tool pehle nahi, kaam pehle tay hota hai.",
+  "p2_sticker": false,
+  "p3_body": "Asal jawab ye hai: tool is baat par depend karta hai ke tum bana kya rahe ho. Website ya SaaS ke liye visual AI builder, mobile app ke liye mobile builder, aur planning ke liye ChatGPT jaisa AI tool. Ek simple recommended path pakro taake confuse na ho.",
+  "p3_faded": "PATH",
+  "p3_head": [
+   [
+    [
+     "KAAM",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "pehle",
+     "script",
+     "B"
+    ],
+    [
+     " TAY KARO",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "p3_kicker": "SAHI TAREEQA",
+  "p3_misaal": "Khana tay ho to bazaar ki list khud ban jati hai — pehle menu, phir shopping.",
+  "p3_punch": "Kaam tay, to tool khud saaf ho jata hai.",
+  "p3_sticker": false,
+  "p4_a": "Har tool try kiya. Confusion barhi, app zero.",
+  "p4_b": "Ek kaam, ek tool. Shuruaat saaf, app tayyar.",
+  "p4_line2": "KAAM PEHLE, TOOL BAAD.",
+  "p4_question": "Tum is waqt kis tool par atke hue ho?",
+  "q": 3,
+  "slug": "q03-pehla-ai-tool",
+  "sticker": "HAR BEGINNER ATKA HAI",
+  "sticker_x": 470,
+  "tags": "#AITools #VibeCoding #AIAppDevelopment #TheAleBuilds #Kreafy"
+ },
+ {
+  "a_short": "Jo tool mashhoor hai, har kaam usi se karne ki koshish.",
+  "a_title": "Ek hi tool sab ke liye",
+  "b_short": "Hathora, screwdriver, drill — har ek ka kaam alag hai.",
+  "b_title": "Har kaam ka apna tool",
+  "cap_body": "Ye sab alag alag kaam ke tools hain. Ek hathora hai, ek screwdriver hai, ek drill hai. Ghar banane mein sab useful ho sakte hain, lekin har kaam ke liye ek hi tool best nahi hota.\n\nPehle kaam samjho, phir us kaam ka tool chuno — yehi farq beginner ko confuse hone se bachata hai.",
+  "cap_hook": "Lovable, Replit, Bolt, Cursor, FlutterFlow — ye sab ek cheez nahi hain.",
+  "cap_q": "In mein se tum ne kaunsa tool try kiya hai?",
+  "cap_x": "Lovable, Replit, Bolt, Cursor, FlutterFlow — sab ek nahi hain.\n\nEk hathora, ek screwdriver, ek drill. Har kaam ke liye ek hi tool best nahi hota.\n\nKaam pehle, tool baad mein.",
+  "cover_head": [
+   [
+    [
+     "YE SAARE",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "tools",
+     "script",
+     "B"
+    ],
+    [
+     " KYA HAIN?",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "faded": "TOOLS",
+  "hook": [
+   [
+    [
+     "Naam bohat hain, ",
+     0
+    ],
+    [
+     "farq",
+     1
+    ],
+    [
+     " samajh lo —",
+     0
+    ]
+   ],
+   [
+    [
+     "aadhi confusion wahi khatam.",
+     0
+    ]
+   ]
+  ],
+  "p2_body": "Lovable, Replit, Bolt, Cursor, FlutterFlow — naam sun kar beginner samajhta hai sab ek hi cheez ke naam hain, ya jo sab se mashhoor hai wohi har kaam ke liye best hoga. Yehi samajh baad mein galat tool par waqt zaya karti hai.",
+  "p2_faded": "LIST",
+  "p2_head": [
+   [
+    [
+     "EK HI",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "tool?",
+     "script",
+     "B"
+    ]
+   ]
+  ],
+  "p2_kicker": "NAAM SUN KAR CONFUSION",
+  "p2_misaal": "Drill se screw kasne ki koshish karo — kaam bhi bigde ga, auzaar bhi.",
+  "p2_punch": "Mashhoor tool, har kaam ka tool nahi hota.",
+  "p2_sticker": false,
+  "p3_body": "Ye sab alag alag kaam ke tools hain. Simple samjho: ek hathora hai, ek screwdriver hai, ek drill hai. Ghar banane mein sab useful ho sakte hain, lekin har kaam ke liye ek hi tool best nahi hota. Kaam dekho, phir tool chuno.",
+  "p3_faded": "KAAM",
+  "p3_head": [
+   [
+    [
+     "HAR",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "kaam",
+     "script",
+     "B"
+    ],
+    [
+     " KA TOOL",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "p3_kicker": "ASAL FARQ",
+  "p3_misaal": "Keel ke liye hathora, screw ke liye screwdriver — auzaar kaam se banta hai.",
+  "p3_punch": "Tool ka naam nahi, us ka kaam pehchano.",
+  "p3_sticker": false,
+  "p4_a": "Ek tool har kaam par. Waqt zaya, result aadha.",
+  "p4_b": "Har kaam ka apna tool. Kaam saaf, result poora.",
+  "p4_line2": "AUZAAR KAAM SE.",
+  "p4_question": "Tum ne ab tak kaun kaun se tools try kiye hain?",
+  "q": 4,
+  "slug": "q04-tools-kya-hain",
+  "sticker": "NAAM ALAG, KAAM ALAG",
+  "tags": "#AITools #Lovable #Cursor #VibeCoding #TheAleBuilds #Kreafy",
+  "sticker_x": 490
+ },
+ {
+  "a_short": "App, data, payment — sab ek hi tool se expect karna.",
+  "a_title": "Ek tool, poori umeed",
+  "b_short": "Ek app banata hai, ek data rakhta hai, ek payment leta hai.",
+  "b_title": "2-4 tools ki team",
+  "cap_body": "Real product mein aksar 2 se 4 tools mil kar kaam karte hain: ek tool app banata hai, ek database rakhta hai, ek payment leta hai.\n\nIs liye ek tool par poora bojh dalne ke bajaye har kaam ke liye sahi tool chuno — yehi professional tareeqa hai.",
+  "cap_hook": "Kya ek hi AI tool se poora product ban sakta hai? Kabhi haan — lekin real product ki asal kahani aur hai.",
+  "cap_q": "Tum abhi kitne tools use kar rahe ho?",
+  "cap_x": "Ek hi AI tool se poora product?\n\nKabhi kabhi haan. Lekin real product mein aksar 2-4 tools mil kar kaam karte hain: app, database, payment — har ek apna kaam.",
+  "cover_head": [
+   [
+    [
+     "EK HI TOOL SE",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "poora",
+     "script",
+     "B"
+    ],
+    [
+     " PRODUCT?",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "faded": "EK?",
+  "hook": [
+   [
+    [
+     "Ek tool se sab ho jayega? ",
+     0
+    ],
+    [
+     "Kabhi",
+     1
+    ],
+    [
+     " haan,",
+     0
+    ]
+   ],
+   [
+    [
+     "lekin asal baat andar hai.",
+     0
+    ]
+   ]
+  ],
+  "hook_gap": 50,
+  "p2_body": "Bohat se beginners samajhte hain ke ek hi AI tool mil jaye to poora product usi se ban jayega — app bhi, data bhi, payment bhi. Chhote test mein ye ho bhi jata hai, lekin real product is umeed par ruk jata hai.",
+  "p2_faded": "SAB?",
+  "p2_head": [
+   [
+    [
+     "SAB",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "ek se?",
+     "script",
+     "B"
+    ]
+   ]
+  ],
+  "p2_kicker": "UMMEED AUR HAQEEQAT",
+  "p2_misaal": "Ek hi mazdoor se poora ghar — neenv, deewarein, bijli, paint — sab ek banda? Waqt bhi lage ga, kaam bhi adhoora rahe ga.",
+  "p2_punch": "Ek tool ki umeed, real product ki rukawat hai.",
+  "p2_sticker": false,
+  "p3_body": "Kabhi kabhi ek tool se product ban bhi jata hai. Lekin real product mein aksar 2 se 4 tools mil kar kaam karte hain: ek tool app banata hai, ek database rakhta hai, ek payment leta hai. Har tool apna kaam karta hai, aur product poora hota hai.",
+  "p3_faded": "TEAM",
+  "p3_head": [
+   [
+    [
+     "TOOLS KI",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "team",
+     "script",
+     "B"
+    ]
+   ]
+  ],
+  "p3_kicker": "REAL PRODUCT KA TAREEQA",
+  "p3_misaal": "Ghar ki team bhi aisi hi hoti hai — mistri, electrician, plumber — har ek apna kaam.",
+  "p3_punch": "Product ek tool se nahi, tools ki team se banta hai.",
+  "p3_sticker": false,
+  "p4_a": "Ek tool par sab bojh. Product adha, rukawat zyada.",
+  "p4_b": "Har kaam ka tool alag. Product poora, raasta saaf.",
+  "p4_line2": "TEAM SE PRODUCT.",
+  "p4_question": "Tumhare product mein kaun kaun se kaam hain — gin kar dekha hai?",
+  "q": 5,
+  "slug": "q05-ek-tool-product",
+  "sticker": "SAB KA SAWAL",
+  "tags": "#AITools #ProductDevelopment #VibeCoding #TheAleBuilds #Kreafy"
+ },
+ {
+  "a_short": "App baad mein, pehle mahinon sirf coding seekhte raho.",
+  "a_title": "Pehle poori coding",
+  "b_short": "Start ke liye coding nahi — baad mein basic samajh kaafi hai.",
+  "b_title": "Pehle shuruaat, phir basics",
+  "cap_body": "Start karne ke liye coding seekhna zaroori nahi. Lekin baad mein in ke naam aur basic kaam samajh lena helpful hota hai.\n\nJaise gaari chalane ke liye mechanic banna zaroori nahi, lekin petrol aur brake ka pata hona chahiye. Pehle shuruaat karo, basics saath saath ajayenge.",
+  "cap_hook": "Kya app banane ke liye pehle HTML, CSS, JavaScript seekhna zaroori hai? Nahi — aur wajah saaf hai.",
+  "cap_q": "Tum pehle coding seekhne walon mein se ho ya pehle banane walon mein se?",
+  "cap_x": "HTML, CSS, JavaScript seekhna zaroori hai?\n\nStart ke liye nahi. Baad mein naam aur basic kaam samajh lena helpful hai.\n\nGaari chalane ke liye mechanic banna zaroori nahi.",
+  "cover_head": [
+   [
+    [
+     "CODING",
+     "head",
+     "O"
+    ],
+    [
+     " SEEKHNA",
+     "head",
+     "B"
+    ]
+   ],
+   [
+    [
+     "zaroori",
+     "script",
+     "B"
+    ],
+    [
+     " HAI?",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "faded": "CODE?",
+  "hook": [
+   [
+    [
+     "Pehle ",
+     0
+    ],
+    [
+     "coding",
+     1
+    ],
+    [
+     " seekhun ya app banaun?",
+     0
+    ]
+   ],
+   [
+    [
+     "Isi sawal mein mahine nikal jate hain.",
+     0
+    ]
+   ]
+  ],
+  "p2_body": "Bohat se log app banane se pehle ye shart laga lete hain: pehle HTML, CSS aur JavaScript poori seekhun ga, phir app banaun ga. Isi intezar mein mahine nikal jate hain aur app kabhi shuru hi nahi hoti.",
+  "p2_faded": "WAIT",
+  "p2_head": [
+   [
+    [
+     "PEHLE",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "coding?",
+     "script",
+     "B"
+    ]
+   ]
+  ],
+  "p2_kicker": "SAB SE BARI RUKAWAT",
+  "p2_misaal": "Gaari kharidne se pehle poora mechanic banne nikal jao — safar kabhi shuru nahi hoga.",
+  "p2_punch": "Poori coding ki shart, shuruaat ki dushman hai.",
+  "p2_sticker": false,
+  "p3_body": "Start karne ke liye HTML, CSS, JavaScript seekhna zaroori nahi. Lekin baad mein in ke naam aur basic kaam samajh lena helpful hota hai. Jaise gaari chalane ke liye mechanic banna zaroori nahi, lekin petrol aur brake ka pata hona chahiye.",
+  "p3_faded": "BASIC",
+  "p3_head": [
+   [
+    [
+     "MECHANIC",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "nahi,",
+     "script",
+     "B"
+    ],
+    [
+     " DRIVER",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "p3_kicker": "ASAL ZARURAT",
+  "p3_misaal": "Driver ko petrol aur brake ka pata ho — engine kholna us ka kaam nahi.",
+  "p3_punch": "Shuruaat ke liye chalana seekho, mechanic baad mein.",
+  "p3_sticker": false,
+  "p4_a": "Pehle poori coding. Mahine intezar, app zero.",
+  "p4_b": "Pehle app ki shuruaat. Basics saath saath samajh.",
+  "p4_line2": "SHURUAAT PEHLE.",
+  "p4_question": "Tum is sawal ki wajah se kitne arse se ruke hue ho?",
+  "q": 6,
+  "slug": "q06-html-css-js",
+  "sticker": "SAB SE BARI RUKAWAT",
+  "tags": "#HTML #CSS #JavaScript #VibeCoding #TheAleBuilds #Kreafy",
+  "sticker_x": 500
+ },
+ {
+  "a_short": "Pehle din hi SaaS ya mobile app — seedhi chhor kar jump.",
+  "a_title": "Seedha bara product",
+  "b_short": "Website, phir web app, phir SaaS, phir mobile app.",
+  "b_title": "Seedhi wala order",
+  "cap_body": "Bilkul beginner ho to pehle simple website, phir small web app, phir SaaS, phir mobile app.\n\nSeedhi pehli se chadhte hain, chhat par seedha jump nahi karte. Har step agle step ki tayyari hai — order sahi ho to bara product bhi mushkil nahi lagta.",
+  "cap_hook": "Pehle kya banaun — website, SaaS ya mobile app? Is ka ek saaf order hai.",
+  "cap_q": "Tum ne apni pehli website banai hai ya seedha app par ho?",
+  "cap_x": "Pehle kya banaun?\n\nOrder: simple website, phir small web app, phir SaaS, phir mobile app.\n\nSeedhi pehli se chadhte hain, chhat par jump nahi karte.",
+  "cover_head": [
+   [
+    [
+     "PEHLE KYA",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "banaun?",
+     "script",
+     "B"
+    ]
+   ]
+  ],
+  "faded": "PEHLE?",
+  "hook": [
+   [
+    [
+     "Seedha ",
+     0
+    ],
+    [
+     "SaaS",
+     1
+    ],
+    [
+     " ya mobile app? Yehi",
+     0
+    ]
+   ],
+   [
+    [
+     "galti shuruaat ko mushkil bana deti hai.",
+     0
+    ]
+   ]
+  ],
+  "p2_body": "Beginner aksar pehle din hi sab se bara product chun leta hai — seedha SaaS ya mobile app. Nateeja: pehla hi qadam itna mushkil ke shuruaat bojh ban jati hai, aur hosla wahi toot jata hai.",
+  "p2_faded": "JUMP",
+  "p2_head": [
+   [
+    [
+     "SEEDHA",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "jump?",
+     "script",
+     "B"
+    ]
+   ]
+  ],
+  "p2_kicker": "JUMP WALI SOCH",
+  "p2_misaal": "Pehli dafa gym jao aur sab se bhari wazan utha lo — agle din ana hi band.",
+  "p2_punch": "Bara product ghalat nahi, us ka waqt galat hai.",
+  "p2_sticker": false,
+  "p3_body": "Bilkul beginner ho to order ye hai: pehle simple website, phir small web app, phir SaaS, aur phir mobile app. Seedhi pehli se chadhte hain — chhat par seedha jump nahi karte. Har step agle step ki tayyari hota hai.",
+  "p3_faded": "STEP",
+  "p3_head": [
+   [
+    [
+     "SEEDHI",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "charho",
+     "script",
+     "B"
+    ]
+   ]
+  ],
+  "p3_kicker": "SAHI ORDER",
+  "p3_misaal": "Seedhi ki pehli seerhi se shuru karo — har qadam agle qadam ko asaan karta hai.",
+  "p3_punch": "Order sahi ho to bara product bhi ban jata hai.",
+  "p3_sticker": false,
+  "p4_a": "Seedha jump. Pehla qadam bojh, shuruaat khatam.",
+  "p4_b": "Seedhi wala order. Har step agla step asaan.",
+  "p4_line2": "STEP BY STEP.",
+  "p4_question": "Tum is waqt seedhi ke kis step par ho?",
+  "q": 7,
+  "slug": "q07-pehle-kya-banaun",
+  "sticker": "ORDER HI ASAL HAI",
+  "tags": "#SaaS #WebDevelopment #VibeCoding #TheAleBuilds #Kreafy",
+  "sticker_x": 520
+ },
+ {
+  "a_short": "Hafte laga kar app ready — phir pata chale kisi ko chahiye hi nahi thi.",
+  "a_title": "Pehle bana lo",
+  "b_short": "Banane se pehle check: log waqai ye problem face karte hain?",
+  "b_title": "Pehle 10 logon se poochho",
+  "cap_body": "Product banane se pehle 10 logon se pooch lo: \"Kya aap ye problem face karte ho?\"\n\nAgar jawab haan hai, to banane ka faida hai. Agar nahi, to tum ne mahinon ki mehnat pehle hi bacha li. Validate karna waqt zaya nahi — waqt bachana hai.",
+  "cap_hook": "Idea validate kya hota hai? Banane se pehle ye check karna ke logon ko tumhari cheez chahiye bhi ya nahi.",
+  "cap_q": "Tum ne apna idea kitne logon par test kiya hai?",
+  "cap_x": "Idea validate = banane se pehle check karna ke logon ko ye cheez chahiye bhi ya nahi.\n\n10 logon se pooch lo: \"Kya aap ye problem face karte ho?\"\n\nJawab hi raasta hai.",
+  "cover_head": [
+   [
+    [
+     "IDEA",
+     "head",
+     "O"
+    ],
+    [
+     " VALIDATE?",
+     "head",
+     "B"
+    ]
+   ],
+   [
+    [
+     "matlab",
+     "script",
+     "B"
+    ],
+    [
+     " KYA?",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "faded": "IDEA?",
+  "hook": [
+   [
+    [
+     "App bana li, lekin ",
+     0
+    ],
+    [
+     "user",
+     1
+    ],
+    [
+     " hi nahi —",
+     0
+    ]
+   ],
+   [
+    [
+     "ye dard pehle hi pakra ja sakta tha.",
+     0
+    ]
+   ]
+  ],
+  "p2_body": "Aksar log pehle poora product bana lete hain, aur phir dhoondte hain ke isay use kaun kare ga. Agar logon ko us cheez ki zarurat hi nahi, to mehnat, waqt aur hosla — sab us app ke saath dafan ho jata hai jo kisi ke kaam ki nahi.",
+  "p2_faded": "PEHLE?",
+  "p2_head": [
+   [
+    [
+     "BANA",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "liya,",
+     "script",
+     "B"
+    ],
+    [
+     " PHIR?",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "p2_kicker": "SAB SE MEHNGA DHOKA",
+  "p2_misaal": "Dukaan khol li, maal bhar liya — phir pata chala is gali mein us cheez ka grahak hi nahi ata.",
+  "p2_punch": "Bani hui app, bina zarurat ke, bojh hai.",
+  "p2_sticker": false,
+  "p3_body": "Idea validate ka matlab hai: check karna ke logon ko waqai is cheez ki zarurat hai ya nahi. Product banane se pehle 10 logon se pooch lo: \"Kya aap ye problem face karte ho?\" Un ke jawab hi bata denge ke banane ka faida hai ya nahi.",
+  "p3_faded": "CHECK",
+  "p3_head": [
+   [
+    [
+     "PEHLE",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "poochho",
+     "script",
+     "B"
+    ]
+   ]
+  ],
+  "p3_kicker": "IDEA VALIDATE — MATLAB",
+  "p3_misaal": "Dukaan se pehle gali walon se pooch lo: ye cheez yahan bikegi? Jawab khud raasta dikha dega.",
+  "p3_punch": "10 sawal, aur mahinon ki mehnat bach gayi.",
+  "p3_sticker": false,
+  "p4_a": "Pehle product, phir user ki talaash. Mehnat zaya.",
+  "p4_b": "Pehle 10 logon se check. Phir product, sahi jagah.",
+  "p4_line2": "PEHLE POOCHHO.",
+  "p4_question": "Tum ne apne idea par kitne logon se poochha hai?",
+  "q": 9,
+  "slug": "q09-idea-validate",
+  "sticker": "MEHNAT BACHAYE",
+  "sticker_x": 580,
+  "tags": "#StartupIdea #ProductValidation #VibeCoding #TheAleBuilds #Kreafy"
+ },
+ {
+  "a_short": "Khud hi sochte rehna — shayad ban jaye, shayad nahi.",
+  "a_title": "Sirf andaza lagana",
+  "b_short": "Features, difficulty, problems — AI se pehle hi map banwa lo.",
+  "b_title": "AI se hi poochh lo",
+  "cap_body": "Apna idea AI ko do aur bolo: features, difficulty, APIs, database aur possible problems batao.\n\nAgar kisi special hardware ya bohat unusual technology ki zarurat nahi, to aksar pehla version ban sakta hai. Pehle map, phir faisla.",
+  "cap_hook": "Kaise pata chalega ke tumhara idea AI se ban sakta hai? Andaze se nahi — ek saaf check se.",
+  "cap_q": "Tumhara idea is waqt kis stage par hai — sirf soch ya check ho gaya?",
+  "cap_x": "Mera idea AI se ban sakta hai — kaise pata chale?\n\nAI ko idea do, bolo: features, difficulty, APIs, database, problems batao.\n\nSpecial hardware na chahiye ho to aksar first version ban sakta hai.",
+  "cover_head": [
+   [
+    [
+     "MERA IDEA",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "ban",
+     "script",
+     "B"
+    ],
+    [
+     " SAKTA HAI?",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "faded": "BANEGA?",
+  "hook": [
+   [
+    [
+     "Dimagh mein ",
+     0
+    ],
+    [
+     "shak",
+     1
+    ],
+    [
+     " hai ke ye banega bhi",
+     0
+    ]
+   ],
+   [
+    [
+     "ya nahi? Check karne ka tareeqa andar hai.",
+     0
+    ]
+   ]
+  ],
+  "p2_body": "Bohat se ideas sirf is liye mar jate hain ke banda khud hi andaza lagata rehta hai: ye AI se banega bhi ya nahi? Na koi check, na koi map — bas shak. Aur shak mein para idea kabhi pehla qadam nahi leta.",
+  "p2_faded": "SHAK",
+  "p2_head": [
+   [
+    [
+     "SIRF",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "andaza?",
+     "script",
+     "B"
+    ]
+   ]
+  ],
+  "p2_kicker": "SHAK MEIN ATKA IDEA",
+  "p2_misaal": "Safar par nikle baghair kehte rehna ke raasta band hoga — baghair dekhe faisla.",
+  "p2_punch": "Andaza faisla nahi hota, check hota hai.",
+  "p2_sticker": false,
+  "p3_body": "Tareeqa saaf hai: apna idea AI ko do aur us se bolo — features, difficulty, APIs, database aur possible problems batao. Agar kisi special hardware ya bohat unusual technology ki zarurat nahi, to aksar pehla version ban sakta hai.",
+  "p3_faded": "MAP",
+  "p3_head": [
+   [
+    [
+     "AI SE",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "poochho",
+     "script",
+     "B"
+    ]
+   ]
+  ],
+  "p3_kicker": "CHECK KARNE KA TAREEQA",
+  "p3_misaal": "Safar se pehle map dekh lo: raasta, rukawatein, waqt — sab pehle se saaf.",
+  "p3_punch": "Idea ka map pehle, banane ka faisla baad mein.",
+  "p3_sticker": false,
+  "p4_a": "Sirf andaza. Idea shak mein para raha.",
+  "p4_b": "AI se poora map. Faisla saaf, qadam saaf.",
+  "p4_line2": "MAP PEHLE.",
+  "p4_question": "Tum ne apne idea ka map AI se banwaya hai?",
+  "q": 10,
+  "slug": "q10-idea-ban-sakta",
+  "sticker": "SHAK KHATAM KARO",
+  "tags": "#AIApps #ProductIdeas #VibeCoding #TheAleBuilds #Kreafy"
+ },
+ {
+  "a_short": "\"App bana do\" — baqi sab AI ke guess par.",
+  "a_title": "Sirf ek line ka prompt",
+  "b_short": "Kya banana hai, kis ke liye, features, result kaisa.",
+  "b_title": "4 cheezein clear",
+  "cap_body": "Perfect prompt mein clear hota hai: kya banana hai, kis ke liye hai, kya features hain, aur result kaisa chahiye.\n\nYe 4 cheezein likh do, to AI ko guess nahi karna parta. Prompt ki quality hi result ki quality tay karti hai.",
+  "cap_hook": "Perfect prompt kya hota hai? Wo prompt jis mein 4 cheezein pehle se clear hon.",
+  "cap_q": "Tum apna prompt likhne mein kitna waqt dete ho?",
+  "cap_x": "Perfect prompt = jisme clear ho:\n\n1. Kya banana hai\n2. Kis ke liye hai\n3. Features kya hain\n4. Result kaisa chahiye\n\n4 cheezein clear, zero guess.",
+  "cover_head": [
+   [
+    [
+     "PERFECT",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "prompt",
+     "script",
+     "B"
+    ],
+    [
+     " KYA HAI?",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "faded": "PROMPT",
+  "hook": [
+   [
+    [
+     "Prompt chhota ho ya lamba — ",
+     0
+    ],
+    [
+     "perfect",
+     1
+    ],
+    [
+     " wo hai",
+     0
+    ]
+   ],
+   [
+    [
+     "jis mein ye 4 cheezein hon.",
+     0
+    ]
+   ]
+  ],
+  "hook_gap": 50,
+  "p2_body": "Aksar prompt bas ek line ka hota hai: app bana do. Is mein na ye hai ke banana kya hai, na kis ke liye hai, na features kya hain. Phir jab result soch se alag aye to lagta hai AI ne galti ki — asal mein prompt ne kuch bataya hi nahi tha.",
+  "p2_faded": "EK LINE",
+  "p2_head": [
+   [
+    [
+     "SIRF",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "ek line?",
+     "script",
+     "B"
+    ]
+   ]
+  ],
+  "p2_kicker": "GUESS WALA PROMPT",
+  "p2_misaal": "Hotel mein keh do: khana le ao. Kya, kitna, kis ke liye — kuch nahi bataya. Jo aya, wo guess tha.",
+  "p2_punch": "Jo prompt mein nahi, wo result mein guess hai.",
+  "p2_sticker": false,
+  "p3_body": "Perfect prompt wo hai jismein clear ho: kya banana hai, kis ke liye hai, kya features hain, aur result kaisa chahiye. Ye chaar cheezein likh do to AI ko guess nahi karna parta — usay wohi direction milti hai jo tumhare dimagh mein hai.",
+  "p3_faded": "CLEAR",
+  "p3_head": [
+   [
+    [
+     "4 CHEEZEIN",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "clear",
+     "script",
+     "B"
+    ]
+   ]
+  ],
+  "p3_kicker": "PERFECT PROMPT — 4 CHEEZEIN",
+  "p3_misaal": "Order clear do: kya chahiye, kis ke liye, kitna, kaisa — khana wohi ata hai jo socha tha.",
+  "p3_punch": "Perfect prompt = 4 saaf jawab, zero guess.",
+  "p3_sticker": false,
+  "p4_a": "Ek line ka prompt. Result AI ke guess par.",
+  "p4_b": "4 cheezein clear. Result tumhari soch par.",
+  "p4_line2": "4 CHEEZEIN, ZERO GUESS.",
+  "p4_question": "Tumhare prompt mein ye 4 cheezein hoti hain?",
+  "q": 12,
+  "slug": "q12-perfect-prompt",
+  "sticker": "PROMPT HI RESULT HAI",
+  "tags": "#PromptEngineering #AIPrompts #VibeCoding #TheAleBuilds #Kreafy",
+  "sticker_x": 490
+ },
+ {
+  "a_short": "Screens ban gayin, lekin user ka raasta tay nahi.",
+  "a_title": "Baghair flow ke screens",
+  "b_short": "Home, Sign Up, Dashboard — phir kaam mukammal.",
+  "b_title": "Screen se screen ka map",
+  "cap_body": "Misal dekho: Home se Sign Up, Sign Up se Dashboard, Dashboard se Add Product, aur phir Save.\n\nYe chhota sa map pehle bana lo, to user kabhi khoye ga nahi aur har screen ka maqsad saaf rahe ga. Screens baad mein, raasta pehle.",
+  "cap_hook": "App Flow kya hota hai? User kis screen se kis screen par jayega — is safar ka map.",
+  "cap_q": "Tum ne apni app ka flow kabhi kagaz par banaya hai?",
+  "cap_x": "App Flow = user kis screen se kis screen par jayega.\n\nHome, Sign Up, Dashboard, Add Product, Save.\n\nScreens baad mein, raasta pehle.",
+  "cover_head": [
+   [
+    [
+     "APP FLOW",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "kya",
+     "script",
+     "B"
+    ],
+    [
+     " HOTA HAI?",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "faded": "FLOW",
+  "hook": [
+   [
+    [
+     "User app mein ",
+     0
+    ],
+    [
+     "kho",
+     1
+    ],
+    [
+     " jaye to ghalti design",
+     0
+    ]
+   ],
+   [
+    [
+     "ki nahi — flow na hone ki hai.",
+     0
+    ]
+   ]
+  ],
+  "hook_gap": 42,
+  "p2_body": "Aksar screens to ban jati hain, lekin ye tay nahi hota ke user kis screen se kis screen par jayega. Nateeja: user app mein ghumta rehta hai, kaam tak pohanchta hi nahi — aur app chor kar chala jata hai.",
+  "p2_faded": "KHOYA",
+  "p2_head": [
+   [
+    [
+     "RAASTA",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "kahan?",
+     "script",
+     "B"
+    ]
+   ]
+  ],
+  "p2_kicker": "BINA MAP KE SCREENS",
+  "p2_misaal": "Sheher mein galliyan hain lekin koi map nahi — manzil par pohanchna mushkil.",
+  "p2_punch": "Screens hona kaafi nahi, raasta hona chahiye.",
+  "p2_sticker": false,
+  "p3_body": "App Flow ka matlab hai: user kis screen se kis screen par jayega. Misal: Home se Sign Up, Sign Up se Dashboard, Dashboard se Add Product, aur phir Save. Ye chhota sa map pehle bana lo to na user khoye ga, na app banane wala.",
+  "p3_faded": "MAP",
+  "p3_head": [
+   [
+    [
+     "SCREEN SE",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "screen",
+     "script",
+     "B"
+    ]
+   ]
+  ],
+  "p3_kicker": "APP FLOW — MATLAB",
+  "p3_misaal": "Map par manzil tak ka raasta pehle se khicha ho — safar asaan, galti kam.",
+  "p3_punch": "App Flow = user ke safar ka map.",
+  "p3_sticker": false,
+  "p4_a": "Screens hain, raasta nahi. User kho gaya.",
+  "p4_b": "Flow tay hai. User seedha kaam tak pohanchta hai.",
+  "p4_line2": "RAASTA PEHLE.",
+  "p4_question": "Tumhari app ka flow kagaz par bana hai?",
+  "q": 14,
+  "slug": "q14-app-flow",
+  "sticker": "USER KHO NA JAYE",
+  "tags": "#AppFlow #UXDesign #VibeCoding #TheAleBuilds #Kreafy"
+ },
+ {
+  "a_short": "Har screen alag alag theek — lekin poora safar kaisa hai, pata nahi.",
+  "a_title": "Sirf ek screen dekhna",
+  "b_short": "Pehli nazar se goal complete hone tak ka har qadam.",
+  "b_title": "Poora safar dekhna",
+  "cap_body": "Ek user app use karte waqt ek poora safar karta hai — pehli baar app dekhne se lekar apna goal complete karne tak.\n\nIs safar ko samajh lo to har screen apni sahi jagah par banti hai. User ek screen nahi, poora safar yaad rakhta hai.",
+  "cap_hook": "User Journey kya hai? Wo poora safar jo user pehli nazar se apne goal tak karta hai.",
+  "cap_q": "Tumhari app mein user ka safar kitne steps ka hai?",
+  "cap_x": "User Journey = pehli baar app dekhne se lekar goal complete karne tak ka poora safar.\n\nUser screen nahi, safar yaad rakhta hai.",
+  "cover_head": [
+   [
+    [
+     "USER",
+     "head",
+     "O"
+    ],
+    [
+     " JOURNEY?",
+     "head",
+     "B"
+    ]
+   ],
+   [
+    [
+     "poora",
+     "script",
+     "B"
+    ],
+    [
+     " SAFAR",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "faded": "SAFAR",
+  "hook": [
+   [
+    [
+     "User ka ",
+     0
+    ],
+    [
+     "safar",
+     1
+    ],
+    [
+     " na samjha, to app sirf",
+     0
+    ]
+   ],
+   [
+    [
+     "screens ka majmua reh jati hai.",
+     0
+    ]
+   ]
+  ],
+  "hook_gap": 50,
+  "p2_body": "Aksar hum har screen ko alag alag dekh kar khush ho jate hain — ye wali achi hai, wo wali bhi achi hai. Lekin user ek screen nahi dekhta, wo ek safar karta hai. Aur safar ke beech mein jo rukawat aye, wohi asal tajurba hai.",
+  "p2_faded": "EK?",
+  "p2_head": [
+   [
+    [
+     "EK",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "screen?",
+     "script",
+     "B"
+    ]
+   ]
+  ],
+  "p2_kicker": "ADHOORI TASVEER",
+  "p2_misaal": "Ek kamra bohat acha sajaya, lekin ghar ke baqi kamron ka raasta hi mushkil — mehmaan ko ghar kaisa lage ga?",
+  "p2_punch": "User screen nahi, safar yaad rakhta hai.",
+  "p2_sticker": false,
+  "p3_body": "User Journey wo poora safar hai jo ek user app use karte waqt karta hai — pehli baar app dekhne se lekar apna goal complete karne tak. Is safar ko pehle samajh lo, to har screen apni sahi jagah par banti hai.",
+  "p3_faded": "GOAL",
+  "p3_head": [
+   [
+    [
+     "PEHLI NAZAR SE",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "goal",
+     "script",
+     "B"
+    ],
+    [
+     " TAK",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "p3_kicker": "USER JOURNEY — MATLAB",
+  "p3_misaal": "Mehmaan ke safar ko dekho: darwaze se bethak tak, khane se rukhsat tak — har qadam tajurba hai.",
+  "p3_punch": "User Journey = pehli nazar se goal tak ka safar.",
+  "p3_sticker": false,
+  "p4_a": "Har screen alag theek. Poora safar bigda hua.",
+  "p4_b": "Poora safar saaf. Har screen apni jagah par.",
+  "p4_line2": "SAFAR SAMAJH LO.",
+  "p4_question": "Tum ne apni app ko user ke safar se kabhi dekha hai?",
+  "q": 15,
+  "slug": "q15-user-journey",
+  "sticker": "SAFAR HI TAJURBA HAI",
+  "tags": "#UserJourney #UXDesign #VibeCoding #TheAleBuilds #Kreafy",
+  "sticker_x": 500
+ }
+]
