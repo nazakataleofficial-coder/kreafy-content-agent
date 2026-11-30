@@ -1,0 +1,1122 @@
+[
+ {
+  "a_short": "Information dikhati hai. User parhta hai, dekhta hai, bas.",
+  "a_title": "Website — sirf dekhna",
+  "b_short": "User login karta hai, data add karta hai, kaam hota hai.",
+  "b_title": "Web App / SaaS — kaam karna",
+  "cap_body": "Website information dikhati hai, digital brochure ki tarah. Web App mein user kaam karta hai — login, data, order. SaaS wohi Web App hai jo business ki tarah chalti hai, jaise Canva. Mobile App phone mein install hoti hai, jaise WhatsApp.\n\nBeginner ki sab se pehli galti: har cheez ko app keh dena aur product type clear na karna. Pehle ye tay karo ke bana kya rahe ho, phir tool aur plan khud saaf ho jata hai.",
+  "cap_hook": "Website, Web App, SaaS aur Mobile App — chaaron ek cheez nahi hain.",
+  "cap_q": "Tumhara idea in chaaron mein se asal mein hai kya?",
+  "cap_x": "Website = dekhna. Web App = kaam karna. SaaS = online tool jo business hai. Mobile App = phone mein install.\n\nHar cheez ko app keh dena hi pehli confusion hai.",
+  "cover_head": [
+   [
+    [
+     "WEBSITE YA",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "App?",
+     "script",
+     "B"
+    ],
+    [
+     " SAAS?",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "faded": "FARQ",
+  "hook": [
+   [
+    [
+     "Har cheez ko ",
+     0
+    ],
+    [
+     "app",
+     1
+    ],
+    [
+     " keh dena hi",
+     0
+    ]
+   ],
+   [
+    [
+     "pehli confusion hai.",
+     0
+    ]
+   ]
+  ],
+  "p2_body": "Website ek digital brochure jaisi hoti hai. School ki website par fees, courses aur timing dekh sakte ho — lekin wahan koi kaam nahi hota. Jo product sirf information dikhaye, use app kehna ghalat hai.",
+  "p2_faded": "INFO",
+  "p2_head": [
+   [
+    [
+     "SIRF",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "info?",
+     "script",
+     "B"
+    ]
+   ]
+  ],
+  "p2_kicker": "WEBSITE — DIGITAL BROCHURE",
+  "p2_misaal": "Clothing store ki site par sirf kapron ki photos aur prices hon — ye website hai.",
+  "p2_punch": "Website = dekhna. Kaam nahi, sirf maloomat.",
+  "p2_sticker": false,
+  "p3_body": "Web App mein user kaam karta hai — expense add karna, order dena, cart banana. Aur jab yehi Web App ek business ki tarah chale, free aur paid users ke saath, to use SaaS kehte hain — jaise Canva. Mobile App wo hai jo phone mein install hoti hai, jaise WhatsApp.",
+  "p3_faded": "KAAM",
+  "p3_head": [
+   [
+    [
+     "KAAM",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "yahan",
+     "script",
+     "B"
+    ],
+    [
+     " HOTA HAI",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "p3_kicker": "WEB APP AUR SAAS",
+  "p3_misaal": "Usi clothing store mein cart aur order lag jaye to web app; subscription wala design tool bane to SaaS.",
+  "p3_punch": "Web App = kaam karna, SaaS = online tool jo business hai.",
+  "p3_sticker": false,
+  "p4_a": "Sirf information dikhani hai. User kuch add nahi karta.",
+  "p4_b": "User login karke kaam karta hai, data save hota hai.",
+  "p4_line2": "DEKHNA YA KAAM?",
+  "p4_question": "Tum jo bana rahe ho, wo website hai ya asal app?",
+  "q": 1,
+  "slug": "q01-website-vs-app",
+  "sticker": "SAB SE PEHLI CONFUSION",
+  "tags": "#WebDevelopment #SaaS #VibeCoding #AIAppDevelopment #TheAleBuilds #Kreafy",
+  "sticker_x": 505,
+  "hook_gap": 58
+ },
+ {
+  "a_short": "Log samajhte hain coding ke baghair sirf khilona app banti hai.",
+  "a_title": "Sirf demo banega?",
+  "b_short": "AI code likh degi — lekin direction tumhein deni hogi.",
+  "b_title": "Real app mumkin hai",
+  "cap_body": "Aaj AI tumhare liye code likh sakti hai. Tumhein coding se zyada ye seekhna zaroori hai: kya banana hai, kis tarah banana hai, aur result check kaise karna hai.\n\nBeginner ki galti: AI se vague prompt mein full app expect karna. Direction tumhari hogi, coding AI kar degi.",
+  "cap_hook": "Kya zero coding ke saath real app ban sakti hai? Haan — lekin ek shart ke saath.",
+  "cap_q": "Agar coding rukawat na ho, to tum sab se pehle kya banao ge?",
+  "cap_x": "Zero coding se real app? Haan.\n\nAI code likh degi. Lekin kya banana hai aur result check kaise karna hai — ye tumhein aana chahiye.\n\nDirection tumhari, coding AI ki.",
+  "cover_head": [
+   [
+    [
+     "ZERO CODING,",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "real",
+     "script",
+     "B"
+    ],
+    [
+     " APP?",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "faded": "REAL?",
+  "hook": [
+   [
+    [
+     "Coding nahi aati, lekin ",
+     0
+    ],
+    [
+     "real app",
+     1
+    ]
+   ],
+   [
+    [
+     "banana hai? Jawab andar hai.",
+     0
+    ]
+   ]
+  ],
+  "p2_body": "Bohat se log samajhte hain ke coding seekhe baghair asal, chalne wali app ban hi nahi sakti. Ya phir dusri extreme: AI sab kuch khud kar degi, humein kuch seekhne ki zarurat nahi. Dono soch ghalat hain.",
+  "p2_faded": "DEMO",
+  "p2_head": [
+   [
+    [
+     "SIRF",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "demo?",
+     "script",
+     "B"
+    ]
+   ]
+  ],
+  "p2_kicker": "AAM GHALAT FEHMI",
+  "p2_misaal": "Builder ko sirf keh do ghar bana do — na rooms bataye, na map diya. Ghar kaisa banega?",
+  "p2_punch": "Masla coding nahi, direction ka hai.",
+  "p2_sticker": true,
+  "p3_body": "Haan, aaj AI tumhare liye code likh sakti hai aur real app ban sakti hai. Lekin tumhein pehle ye seekhna zyada zaroori hai: kya banana hai, kis tarah banana hai, aur result check kaise karna hai. Shopping app chahiye to clear bolo: product list, cart aur WhatsApp order system chahiye.",
+  "p3_faded": "REAL",
+  "p3_head": [
+   [
+    [
+     "HAAN,",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "mumkin",
+     "script",
+     "B"
+    ],
+    [
+     " HAI",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "p3_kicker": "ASAL HAQEEQAT",
+  "p3_misaal": "Wohi builder, lekin is dafa rooms aur map clear hain — ab ghar wohi banta hai jo socha tha.",
+  "p3_punch": "Coding AI ki zimmedari, direction tumhari.",
+  "p3_sticker": false,
+  "p4_a": "AI se vague umeed. Result random, app adhoori.",
+  "p4_b": "Clear plan aur check. Real app, asal users ke liye.",
+  "p4_line2": "DIRECTION PEHLE.",
+  "p4_question": "Tum apni pehli real app kab shuru kar rahe ho?",
+  "q": 2,
+  "slug": "q02-zero-coding-real-app",
+  "sticker": "SAB KA SAWAL",
+  "tags": "#NoCode #VibeCoding #AIAppDevelopment #TheAleBuilds #Kreafy"
+ },
+ {
+  "a_short": "\"Meri app bana do.\" AI ko tumhare dimagh ki khabar nahi.",
+  "a_title": "Ek vague jumla",
+  "b_short": "Users, screens, features — sab pehle se likha hua.",
+  "b_title": "Clear brief",
+  "cap_body": "Kyun ke AI ko pata hi nahi tumhare dimagh mein kya hai. Jaise builder ko sirf bolo ghar bana do — wo kaise jane 2 kamre chahiyein ya 10?\n\nPehle brief likho: users kaun, screens kaunsi, features kya. Ye chhota plan baad ki confusion aur bugs dono khatam kar deta hai.",
+  "cap_hook": "\"Meri app bana do\" — ye ek jumla AI ke liye kyun enough nahi?",
+  "cap_q": "Tumhara brief kagaz par hai ya sirf dimagh mein?",
+  "cap_x": "\"Meri app bana do\" kyun enough nahi?\n\nAI ko tumhare dimagh ki khabar nahi. Jo bataya nahi, wo guess hoga.\n\nPehle brief likho: users, screens, features.",
+  "cover_head": [
+   [
+    [
+     "\"MERI APP",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "bana",
+     "script",
+     "B"
+    ],
+    [
+     " DO\"?",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "faded": "VAGUE",
+  "hook": [
+   [
+    [
+     "Bas ye ek jumla bola, aur app ",
+     0
+    ],
+    [
+     "adhoori",
+     1
+    ]
+   ],
+   [
+    [
+     "reh gayi. Wajah andar hai.",
+     0
+    ]
+   ]
+  ],
+  "p2_body": "\"Meri app bana do\" is liye enough nahi, kyun ke AI ko pata hi nahi tumhare dimagh mein kya hai. Tumhein ek khaas app nazar aa rahi hai — us ki screens, us ke features — lekin ye sab tum ne kaha hi nahi. Jo kaha nahi, wo AI guess kare gi.",
+  "p2_faded": "DIMAGH",
+  "p2_head": [
+   [
+    [
+     "AI KO",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "khabar",
+     "script",
+     "B"
+    ],
+    [
+     " NAHI",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "p2_kicker": "MASLA KYA HAI",
+  "p2_misaal": "Builder ko sirf bolo ghar bana do — wo kaise jane 2 kamre chahiyein ya 10?",
+  "p2_punch": "Jo bataya nahi, wo guess hoga. Aur guess aksar ghalat hota hai.",
+  "p2_sticker": false,
+  "p3_body": "App banwane se pehle ek saaf brief likho: app kya kare gi, users kaun honge, screens kaunsi hongi, aur har screen par kya hoga. Ye chhota sa plan baad ki confusion aur bugs dono khatam kar deta hai — AI ko bhi wahi direction milti hai jo tumhare dimagh mein hai.",
+  "p3_faded": "BRIEF",
+  "p3_head": [
+   [
+    [
+     "PEHLE",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "brief",
+     "script",
+     "B"
+    ],
+    [
+     " DO",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "p3_kicker": "SAHI TAREEQA",
+  "p3_misaal": "Builder ko kamre, kitchen aur map pehle bata do — phir ghar wohi banta hai jo chahiye.",
+  "p3_punch": "Brief clear, to app clear. Yehi pehla usool hai.",
+  "p3_sticker": false,
+  "p4_a": "Ek jumla, sau guess. App adhoori, waqt zaya.",
+  "p4_b": "Ek saaf brief, ek saaf app. Confusion khatam.",
+  "p4_line2": "GUESS YA BRIEF?",
+  "p4_question": "Tum ne apni app ka brief likha hai, ya abhi dimagh mein hi hai?",
+  "q": 11,
+  "slug": "q11-meri-app-bana-do",
+  "sticker": "HAR BEGINNER KI GALTI",
+  "tags": "#PromptEngineering #VibeCoding #AIAppDevelopment #TheAleBuilds #Kreafy"
+ },
+ {
+  "a_short": "Sab kuch zehen mein hai — AI ko aur team ko andaza hi nahi.",
+  "a_title": "Dimagh mein idea",
+  "b_short": "Users, screens, features aur rules — sab ek document mein.",
+  "b_title": "PRD — likha hua plan",
+  "cap_body": "PRD (Product Requirements Document) app ka complete written plan hota hai: app kya kare gi, users kaun honge, screens kya hongi, features kya honge.\n\nBeginner ki galti: plan ke baghair AI ko app banwane lag jana. Pehle naqsha, phir tameer.",
+  "cap_hook": "PRD kya hai? App ka naqsha — aur baghair naqshay ke app waisi hi banti hai jaisa baghair map ke ghar.",
+  "cap_q": "Tum ne apni app ka PRD likha hai?",
+  "cap_x": "PRD = Product Requirements Document.\n\nApp ka naqsha: users kaun, screens kaunsi, features kya.\n\nBaghair naqshay ke app, baghair map ke ghar jaisi hai.",
+  "cover_head": [
+   [
+    [
+     "PRD",
+     "head",
+     "O"
+    ],
+    [
+     " KYA",
+     "head",
+     "B"
+    ]
+   ],
+   [
+    [
+     "hota",
+     "script",
+     "B"
+    ],
+    [
+     " HAI?",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "faded": "PRD",
+  "hook": [
+   [
+    [
+     "Baghair ",
+     0
+    ],
+    [
+     "naqshay",
+     1
+    ],
+    [
+     " ke app banana, baghair",
+     0
+    ]
+   ],
+   [
+    [
+     "map ke ghar banana hai.",
+     0
+    ]
+   ]
+  ],
+  "p2_body": "Beginner ki aam galti: plan ke baghair seedha AI ko app banwane lag jana. Idea dimagh mein saaf lagta hai, lekin jab banne lagta hai to har step par naye sawal uthte hain — ye screen kaisi ho, ye feature kare kya? Aur har jawab ke saath app badalti rehti hai.",
+  "p2_faded": "IDEA",
+  "p2_head": [
+   [
+    [
+     "SIRF",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "idea?",
+     "script",
+     "B"
+    ]
+   ]
+  ],
+  "p2_kicker": "BAGHAIR NAQSHAY KE",
+  "p2_misaal": "Baghair naqshay ke ghar shuru kar do — deewar banegi, phir tootti rahe gi.",
+  "p2_punch": "Dimagh wala idea, banne par badal jata hai.",
+  "p2_sticker": false,
+  "p3_body": "PRD app ka complete naqsha hota hai — ek written plan jismein likha hota hai: app kya kare gi, users kaun honge, screens kya hongi aur features kya honge. Is ek document se AI ko bhi aur developer ko bhi sahi direction mil jati hai, aur beech mein confusion nahi hoti.",
+  "p3_faded": "PLAN",
+  "p3_head": [
+   [
+    [
+     "APP KA",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "naqsha",
+     "script",
+     "B"
+    ]
+   ]
+  ],
+  "p3_kicker": "PRD — PRODUCT REQUIREMENTS DOCUMENT",
+  "p3_misaal": "Ghar banane se pehle naqsha hota hai — kamre, darwaze, sab pehle se tay.",
+  "p3_punch": "PRD = app ka naqsha. Pehle naqsha, phir tameer.",
+  "p3_sticker": false,
+  "p4_a": "Idea dimagh mein. Har step par confusion aur tabdeeli.",
+  "p4_b": "PRD kagaz par. Har step saaf, har feature tay.",
+  "p4_line2": "NAQSHA PEHLE.",
+  "p4_question": "Tumhari app ka naqsha bana hai, ya seedha tameer chal rahi hai?",
+  "q": 13,
+  "slug": "q13-prd-kya-hai",
+  "sticker": "APP KA NAQSHA",
+  "tags": "#PRD #ProductManagement #VibeCoding #TheAleBuilds #Kreafy"
+ },
+ {
+  "a_short": "Baat barhti jati hai, purani baatein side par hoti jati hain.",
+  "a_title": "Ek hi lambi chat",
+  "b_short": "Zaroori baatein document mein — AI ko dobara mil jati hain.",
+  "b_title": "Context manage karo",
+  "cap_body": "AI ke paas ek limited desk hota hai. Chat lambi ho to purane kagaz side par chale jate hain — isiliye shuru wali baatein bhool jati hain.\n\nHal: zaroori faislay aur plan document mein likho. Nayi chat mein wahi document de do, saari baat wapas samne.",
+  "cap_hook": "AI tumhari purani baat kyun bhool jati hai? Kyun ke us ki desk chhoti hai.",
+  "cap_q": "Tum project ke faislay kahan mehfooz karte ho?",
+  "cap_x": "AI purani baat kyun bhoolti hai?\n\nUs ki desk limited hai. Chat lambi = purane kagaz side par.\n\nHal: faislay document mein likho, chat mein nahi.",
+  "cover_head": [
+   [
+    [
+     "AI PURANI BAAT",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "kyun",
+     "script",
+     "B"
+    ],
+    [
+     " BHOOLTI HAI?",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "faded": "BHOOL",
+  "hook": [
+   [
+    [
+     "Tum ghalat nahi — AI ki ",
+     0
+    ],
+    [
+     "desk",
+     1
+    ],
+    [
+     " hi chhoti",
+     0
+    ]
+   ],
+   [
+    [
+     "hai. Matlab andar hai.",
+     0
+    ]
+   ]
+  ],
+  "p2_body": "AI ke paas ek limited desk hota hai — ek waqt mein sirf itni hi information samne reh sakti hai. Jab chat bohat lambi ho jaye aur naye kagaz aate jayen, to purane kagaz side par chale jate hain. Isi liye AI wohi baat bhool jati hai jo tum ne chat ke shuru mein kahi thi.",
+  "p2_faded": "DESK",
+  "p2_head": [
+   [
+    [
+     "CHHOTI",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "desk",
+     "script",
+     "B"
+    ]
+   ]
+  ],
+  "p2_kicker": "ASAL WAJAH",
+  "p2_misaal": "Mez par 200 files rakh do — neeche wali file dhundna mushkil, aur aksar nazar hi nahi aati.",
+  "p2_punch": "AI bhoolti nahi, us ki desk bhar jati hai.",
+  "p2_sticker": false,
+  "p3_body": "Is ka hal chat ko lamba karna nahi, zaroori baatein chat se bahar mehfooz karna hai. Project ke faislay, rules aur plan ek document mein likho. Nayi chat shuru ho to wahi document AI ko de do — purani saari baat ek saath wapas samne aa jati hai, aur kaam wahi se aage barhta hai.",
+  "p3_faded": "DOCS",
+  "p3_head": [
+   [
+    [
+     "BAAT",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "likh",
+     "script",
+     "B"
+    ],
+    [
+     " LO",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "p3_kicker": "SAHI TAREEQA",
+  "p3_misaal": "Files almari mein tarteeb se lagi hon to jo chahiye, foran mil jata hai.",
+  "p3_punch": "Chat yaad-dasht nahi hai — document hai.",
+  "p3_sticker": false,
+  "p4_a": "Sab kuch chat mein. Desk bhari, baatein ghayab.",
+  "p4_b": "Faislay document mein. Har chat mein sab saaf.",
+  "p4_line2": "DESK YA ALMARI?",
+  "p4_question": "Tumhare project ke faislay kahan likhe hain — chat mein ya document mein?",
+  "q": 21,
+  "slug": "q21-ai-bhoolti-kyun",
+  "sticker": "HAR LAMBI CHAT KA MASLA",
+  "tags": "#ContextWindow #AIWorkflow #VibeCoding #TheAleBuilds #Kreafy"
+ },
+ {
+  "a_short": "Log samajhte hain AI sab kuch hamesha yaad rakhti hai.",
+  "a_title": "Poori kitaab ek saath?",
+  "b_short": "Ek waqt mein sirf itni information jitni table par ajaye.",
+  "b_title": "Working table ki had",
+  "cap_body": "AI ek waqt mein sirf itni information yaad rakh sakti hai jitni us ki working table par ajaye. Table bhar jaye to purani baatein side par ho jati hain.\n\nIsi liye professional kaam mein zaroori baatein documents aur summaries mein rakhi jati hain, sirf chat ke bharose nahi.",
+  "cap_hook": "Context Window kya hai? AI ki working table — aur us table ki ek had hai.",
+  "cap_q": "Tumhein pehle se Context Window ka matlab pata tha?",
+  "cap_x": "Context Window = AI ki working table.\n\nEk waqt mein sirf itni information jitni table par ajaye. Bhar jaye to purani baat side par.\n\nIsi liye pros docs use karte hain.",
+  "cover_head": [
+   [
+    [
+     "CONTEXT",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "Window",
+     "script",
+     "B"
+    ],
+    [
+     " KYA HAI?",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "faded": "WINDOW",
+  "hook": [
+   [
+    [
+     "AI ki ",
+     0
+    ],
+    [
+     "yaad",
+     1
+    ],
+    [
+     " ki ek had hai — wo had",
+     0
+    ]
+   ],
+   [
+    [
+     "samajh lo, aadha masla hal.",
+     0
+    ]
+   ]
+  ],
+  "p2_body": "Bohat se log samajhte hain ke AI ko ek dafa jo bata diya, wo hamesha yaad rahe ga — chahe chat kitni bhi lambi ho jaye, project kitna bhi bara ho jaye. Yehi ghalat fehmi hai jis ki wajah se log heran hote hain: kal wali baat aaj AI ko yaad kyun nahi?",
+  "p2_faded": "KITAAB",
+  "p2_head": [
+   [
+    [
+     "SAB",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "yaad?",
+     "script",
+     "B"
+    ]
+   ]
+  ],
+  "p2_kicker": "AAM SAMAJH",
+  "p2_misaal": "Ek student se umeed karo ke poori library ek hi din mein yaad kar le — mumkin nahi.",
+  "p2_punch": "AI ki yaad unlimited nahi hai.",
+  "p2_sticker": false,
+  "p3_body": "Context Window ka matlab hai: AI ek waqt mein kitni information yaad rakh sakti hai. Samjho ye AI ki working table hai — jo kagaz table par hain, unhi par kaam hoga. Table bhar jaye to purane kagaz hatane padte hain. Isi liye bare project mein zaroori baatein documents aur summaries mein rakhi jati hain.",
+  "p3_faded": "TABLE",
+  "p3_head": [
+   [
+    [
+     "WORKING",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "table",
+     "script",
+     "B"
+    ]
+   ]
+  ],
+  "p3_kicker": "CONTEXT WINDOW — ASAL MATLAB",
+  "p3_misaal": "Table par sirf aaj ke kaam ke kagaz rakho — baqi almari mein, zarurat par nikal ayenge.",
+  "p3_punch": "Context Window = AI ki working table.",
+  "p3_sticker": false,
+  "p4_a": "Umeed: AI sab yaad rakhe. Nateeja: hairani aur confusion.",
+  "p4_b": "Samajh: table ki had hai. Nateeja: docs aur summary se kaam.",
+  "p4_line2": "HAD SAMAJH LO.",
+  "p4_question": "Tum apne project ki zaroori baatein table par rakhte ho ya almari mein?",
+  "q": 22,
+  "slug": "q22-context-window",
+  "sticker": "AI KI YAAD KI HAD",
+  "tags": "#ContextWindow #AIWorkflow #VibeCoding #TheAleBuilds #Kreafy"
+ },
+ {
+  "a_short": "\"Bug theek kar do\" keh diya — AI ne aadha project chhu liya.",
+  "a_title": "Baghair roke kaam",
+  "b_short": "Pehle plan dekho, sirf wahi file — phir check karo.",
+  "b_title": "Scope fix karke do",
+  "cap_body": "Kabhi bug asal mein doosri file se juda hota hai, lekin AI unnecessary changes bhi kar sakti hai. Is liye pehle plan dekhna chahiye: kaunsi files badlengi aur kyun?\n\nUsool: pehle plan, phir ijazat, phir check. Sirf bug jaye ga, baqi project mehfooz rahe ga.",
+  "cap_hook": "AI bug fix karte hue doosri files kyun change kar deti hai — aur isay roka kaise jaye?",
+  "cap_q": "Tumhare saath ye kabhi hua hai — ek fix, aur dusri cheez tooti?",
+  "cap_x": "AI bug fix mein doosri files kyun badalti hai?\n\nKabhi bug juda hota hai, kabhi tabdeeli fazool.\n\nHal: pehle plan mango, sirf zaroori file ki ijazat do, baad mein check karo.",
+  "cover_head": [
+   [
+    [
+     "EK BUG THEEK,",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "doosri",
+     "script",
+     "B"
+    ],
+    [
+     " FILES BADAL GAYIN?",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "faded": "FILES",
+  "hook": [
+   [
+    [
+     "Bug fix karwaya, aur jo ",
+     0
+    ],
+    [
+     "sahi",
+     1
+    ],
+    [
+     " tha wo bhi",
+     0
+    ]
+   ],
+   [
+    [
+     "bigar gaya? Wajah andar hai.",
+     0
+    ]
+   ]
+  ],
+  "p2_body": "Kabhi ek bug asal mein doosri file se connected hota hai — wahan ki tabdeeli zaroori hoti hai. Lekin AI kabhi kabhi unnecessary changes bhi kar deti hai: jo file chhune ki zarurat nahi thi, wo bhi badal gayi. Aur tumhein pata tab chalta hai jab sahi chalne wali cheez toot jati hai.",
+  "p2_faded": "LINK",
+  "p2_head": [
+   [
+    [
+     "BUG",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "judaa",
+     "script",
+     "B"
+    ],
+    [
+     " HOTA HAI",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "p2_kicker": "YE HOTA KYUN HAI",
+  "p2_misaal": "Mazdoor ko nalka theek karne bheja, wo poori deewar ki paint bhi badal aya.",
+  "p2_punch": "Har tabdeeli zaroori nahi hoti.",
+  "p2_sticker": false,
+  "p3_body": "Hal saaf hai: bug fix se pehle AI se plan mango — kaunsi files change hongi aur kyun. Sirf zaroori files ki ijazat do, aur kaam ke baad tabdeeli check karo. Is tarah connected file ka asal fix bhi ho jata hai aur baqi project mehfooz rehta hai.",
+  "p3_faded": "PLAN",
+  "p3_head": [
+   [
+    [
+     "PEHLE",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "plan",
+     "script",
+     "B"
+    ],
+    [
+     " DEKHO",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "p3_kicker": "ROKNE KA TAREEQA",
+  "p3_misaal": "Mazdoor ko pehle bata do: sirf nalka, baqi kuch nahi chhuna. Kaam ke baad khud check bhi karo.",
+  "p3_punch": "Pehle plan, phir ijazat, phir check — yehi order hai.",
+  "p3_sticker": false,
+  "p4_a": "Baghair plan ke fix. Sahi cheezein bhi toot gayin.",
+  "p4_b": "Plan ke saath fix. Sirf bug gaya, baqi mehfooz.",
+  "p4_line2": "PLAN YA NUQSAN?",
+  "p4_question": "Tum bug fix se pehle AI se plan mangte ho?",
+  "q": 28,
+  "slug": "q28-ai-doosri-files",
+  "sticker": "HAR BUILDER KA DARD",
+  "tags": "#Debugging #AIWorkflow #VibeCoding #TheAleBuilds #Kreafy"
+ },
+ {
+  "a_short": "Bari screen par sab perfect — phone par cheezein bahar.",
+  "a_title": "Sirf desktop par test",
+  "b_short": "Flexible design har screen par khud ko dhal leta hai.",
+  "b_title": "Mobile par bhi check",
+  "cap_body": "Kyun ke desktop ki screen bari hai. Agar design flexible na ho to phone par cheezein bahar nikal jati hain — button kat-ta hai, layout bigar jata hai. Aur zyada tar visitors phone par hi ate hain.\n\nUsool: design flexible banao, aur launch se pehle khud phone par check karo.",
+  "cap_hook": "Site desktop par perfect hai lekin mobile par toot jati hai — kyun?",
+  "cap_q": "Sach batao — apni site phone par aakhri dafa kab dekhi thi?",
+  "cap_x": "Desktop par sahi, mobile par tooti — kyun?\n\nDesign flexible nahi. Chhoti screen par sab bahar nikal jata hai.\n\nAur zyada tar visitors phone par ate hain.",
+  "cover_head": [
+   [
+    [
+     "DESKTOP PAR SAHI,",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "mobile",
+     "script",
+     "B"
+    ],
+    [
+     " PAR TOOTI?",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "faded": "MOBILE",
+  "hook": [
+   [
+    [
+     "Tumhari site ",
+     0
+    ],
+    [
+     "phone",
+     1
+    ],
+    [
+     " par kaisi dikhti hai —",
+     0
+    ]
+   ],
+   [
+    [
+     "kabhi khud check kiya?",
+     0
+    ]
+   ]
+  ],
+  "p2_body": "Desktop ki screen bari hoti hai — wahan sab kuch aram se ajata hai. Lekin agar design flexible na ho, to phone ki chhoti screen par cheezein bahar nikal jati hain: button kat jata hai, text chipak jata hai, layout bigar jata hai. Aur zyada tar visitors phone par hi ate hain.",
+  "p2_faded": "SCREEN",
+  "p2_head": [
+   [
+    [
+     "BARI",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "screen",
+     "script",
+     "B"
+    ],
+    [
+     " KA DHOKA",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "p2_kicker": "TOOTTI KYUN HAI",
+  "p2_misaal": "Bare kamre mein sofa aram se ajaye — chhote kamre mein wahi sofa darwaza rok de.",
+  "p2_punch": "Desktop par sahi hona, kaafi nahi hai.",
+  "p2_sticker": false,
+  "p3_body": "Sahi tareeqa ye hai ke design flexible bane — jo har screen ke size ke hisab se khud ko dhal le. Button clear ho, form simple ho, aur layout phone par bhi readable ho. Aur sab se zaroori: launch se pehle apni site khud phone par khol kar dekho, waisay hi jaise visitor dekhe ga.",
+  "p3_faded": "FLEX",
+  "p3_head": [
+   [
+    [
+     "HAR",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "screen",
+     "script",
+     "B"
+    ],
+    [
+     " PAR CHECK",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "p3_kicker": "SAHI TAREEQA",
+  "p3_misaal": "Wohi sofa jo fold ho kar har kamre mein fit ho jaye — jagah ke hisab se dhalne wala.",
+  "p3_punch": "Jo phone par sahi, wohi asal mein sahi hai.",
+  "p3_sticker": false,
+  "p4_a": "Sirf desktop test. Phone walay visitors ke liye toota tajurba.",
+  "p4_b": "Har screen par check. Har visitor ke liye saaf tajurba.",
+  "p4_line2": "PHONE PEHLE.",
+  "p4_question": "Tum ne apni site aakhri dafa phone par kab check ki thi?",
+  "q": 37,
+  "slug": "q37-desktop-mobile-toot",
+  "sticker": "SAB SE CHHUPA NUQSAN",
+  "tags": "#ResponsiveDesign #WebDevelopment #VibeCoding #TheAleBuilds #Kreafy"
+ },
+ {
+  "a_short": "\"Beautiful app banao\" — AI apni marzi ka aam design de degi.",
+  "a_title": "Vague design prompt",
+  "b_short": "Spacing, colors, typography, buttons — sab tay karke do.",
+  "b_title": "Clear design system",
+  "cap_body": "Jab tum sirf kehte ho beautiful app banao, AI sab se aam design bana deti hai — wahi jo hazaron apps mein hai.\n\nHal: clear design system do — clean spacing, simple colors, proper typography, consistent buttons. Phir har screen ek khandan ki lagti hai.",
+  "cap_hook": "AI se bani UI cheap kyun lagti hai? Kyun ke prompt vague hota hai.",
+  "cap_q": "Tumhara design prompt kaisa hota hai — vague ya system ke saath?",
+  "cap_x": "AI UI cheap kyun lagti hai?\n\nPrompt vague hai: \"beautiful app banao\".\n\nHal: design system do — spacing, colors, typography, consistent buttons.",
+  "cover_head": [
+   [
+    [
+     "AI KI UI",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "cheap",
+     "script",
+     "B"
+    ],
+    [
+     " KYUN LAGTI HAI?",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "faded": "CHEAP",
+  "hook": [
+   [
+    [
+     "\"Beautiful app banao\" — bas yehi ",
+     0
+    ],
+    [
+     "galti",
+     1
+    ]
+   ],
+   [
+    [
+     "hai. Sahi tareeqa andar hai.",
+     0
+    ]
+   ]
+  ],
+  "p2_body": "AI ki UI cheap is liye lagti hai kyun ke prompt vague hota hai. Jab tum sirf kehte ho beautiful app banao, to AI ke paas koi design direction nahi hoti — wo sab se aam, sab se dekha hua design bana deti hai. Wahi design jo hazaron aur apps mein pehle se hai.",
+  "p2_faded": "VAGUE",
+  "p2_head": [
+   [
+    [
+     "VAGUE",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "prompt,",
+     "script",
+     "B"
+    ],
+    [
+     " AAM UI",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "p2_kicker": "CHEAP KYUN LAGTI HAI",
+  "p2_misaal": "Darzi ko sirf bolo acha suit si do — na naap diya, na kapra chuna. Suit kaisa lage ga?",
+  "p2_punch": "Vague prompt ki UI bhi vague hoti hai.",
+  "p2_sticker": false,
+  "p3_body": "Cheap UI ka hal clear design system hai: clean spacing, simple colors, proper typography aur consistent buttons. Ye sab pehle se tay karke AI ko do — phir har screen ek hi khandan ki lagti hai, aur app mehngi aur professional nazar ati hai.",
+  "p3_faded": "SYSTEM",
+  "p3_head": [
+   [
+    [
+     "DESIGN",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "system",
+     "script",
+     "B"
+    ],
+    [
+     " DO",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "p3_kicker": "PREMIUM UI KA TAREEQA",
+  "p3_misaal": "Darzi ko naap, kapra aur style sab bata do — suit bhi waisa hi banta hai.",
+  "p3_punch": "Design system do, premium UI lo.",
+  "p3_sticker": false,
+  "p4_a": "\"Beautiful banao\" — aam design, sasti pehchan.",
+  "p4_b": "Design system tay — har screen professional.",
+  "p4_line2": "SYSTEM HAI TO PREMIUM.",
+  "p4_question": "Tum AI ko design system dete ho, ya sirf beautiful kehte ho?",
+  "q": 39,
+  "slug": "q39-ai-ui-cheap",
+  "sticker": "HAR AI APP KI PEHCHAN",
+  "tags": "#UIDesign #DesignSystem #VibeCoding #TheAleBuilds #Kreafy"
+ },
+ {
+  "a_short": "Darwaza band hai — lekin andar sab ke kamre khule hain.",
+  "a_title": "Sirf login check",
+  "b_short": "Har user sirf apna data dekhe — rule database mein laga hai.",
+  "b_title": "Database rules",
+  "cap_body": "Asal hifazat database ke rules se hoti hai: har user sirf apna data dekh sake. Ye rule screen par nahi, database ke andar lagta hai.\n\nBeginner ki galti sirf login bana kar samajh lena ke app secure ho gayi. Login darwaza hai — hifazat rules hain.",
+  "cap_hook": "Ali ko Ahmed ka data dikh jaye to? Login hona hi kaafi nahi hai.",
+  "cap_q": "Tumhari app mein ye rule laga hai, check kiya hai kabhi?",
+  "cap_x": "Ali ko Ahmed ka data na dikhe — kaise?\n\nSirf login kaafi nahi. Database mein rule lagta hai: har user sirf apna data.\n\nLogin darwaza hai, hifazat rules hain.",
+  "cover_head": [
+   [
+    [
+     "ALI KO AHMED KA",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "data",
+     "script",
+     "B"
+    ],
+    [
+     " DIKH JAYE TO?",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "faded": "DATA",
+  "hook": [
+   [
+    [
+     "Login hai, lekin ",
+     0
+    ],
+    [
+     "data",
+     1
+    ],
+    [
+     " mehfooz nahi — ye",
+     0
+    ]
+   ],
+   [
+    [
+     "khatra aksar nazar nahi ata.",
+     0
+    ]
+   ]
+  ],
+  "p2_body": "Sirf login hona kaafi nahi. Agar database mein rules na hon, to ek user doosre user ka data dekh sakta hai — Ali login karke Ahmed ke orders, Ahmed ki maloomat. Ye wo khatra hai jo screen par nazar nahi ata, lekin asal app ko andar se khokhla kar deta hai.",
+  "p2_faded": "LOGIN",
+  "p2_head": [
+   [
+    [
+     "LOGIN",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "kaafi",
+     "script",
+     "B"
+    ],
+    [
+     " NAHI",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "p2_kicker": "KHATRA KAHAN HAI",
+  "p2_misaal": "Building ka main gate band hai, lekin har flat ka darwaza khula — koi bhi kisi ke ghar mein.",
+  "p2_punch": "Login darwaza hai, hifazat rules hain.",
+  "p2_sticker": false,
+  "p3_body": "Asal hal database mein rules lagana hai: har user sirf apna data dekh sake, doosre ka nahi. Ye rule screen par nahi, database ke andar lagta hai — is liye user chahe jitni koshish kare, usay sirf apni cheezein milti hain. Professional apps mein ye pehle din se hota hai.",
+  "p3_faded": "RULES",
+  "p3_head": [
+   [
+    [
+     "HAR USER,",
+     "head",
+     "O"
+    ]
+   ],
+   [
+    [
+     "apna",
+     "script",
+     "B"
+    ],
+    [
+     " DATA",
+     "head",
+     "B"
+    ]
+   ]
+  ],
+  "p3_kicker": "ASAL HIFAZAT",
+  "p3_misaal": "Har flat ki apni chabi — apna darwaza khulta hai, doosre ka nahi.",
+  "p3_punch": "Har user, sirf apna data — yehi asal security hai.",
+  "p3_sticker": false,
+  "p4_a": "Sirf login. Andar sab khula, data khatre mein.",
+  "p4_b": "Database rules. Har user ko sirf apna data.",
+  "p4_line2": "RULES HI HIFAZAT.",
+  "p4_question": "Tumhari app mein har user sirf apna data dekh sakta hai — pakka?",
+  "q": 49,
+  "slug": "q49-ali-ahmed-data",
+  "sticker": "KHAMOSH KHATRA",
+  "tags": "#AppSecurity #Database #VibeCoding #TheAleBuilds #Kreafy"
+ }
+]
